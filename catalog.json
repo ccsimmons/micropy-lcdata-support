@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "characters": [
+    {
+      "id": "rudolph",
+      "name": "Rudolph",
+      "file": "characters/rudolph.json",
+      "sha256": "897a061756d0b7d6af3f64f7bddf76b291feaaad2e53c294b2dd04425aa245d5"
+    },
+    {
+      "id": "santa",
+      "name": "Santa",
+      "file": "characters/santa.json",
+      "sha256": "5f9ebed8b85de5c31c194ecce7275992e5e93549a5673b0327cb95334aa4bad3"
+    },
+    {
+      "id": "snowman",
+      "name": "Snowman",
+      "file": "characters/snowman.json",
+      "sha256": "7f6b4107a376289409b5a41a4ebbb46b38e4fcfe14f39451ce57adc63f607dee"
+    }
+  ]
+}
