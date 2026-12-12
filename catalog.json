@@ -2,22 +2,28 @@
   "schema": 1,
   "characters": [
     {
+      "id": "felix",
+      "name": "Felix the Cat",
+      "file": "characters/felix.json",
+      "sha256": "75afff436b7402b0132635b08a57d64aa05cc31322a44c4d1555b3c13c009d7c"
+    },
+    {
       "id": "rudolph",
       "name": "Rudolph",
       "file": "characters/rudolph.json",
-      "sha256": "897a061756d0b7d6af3f64f7bddf76b291feaaad2e53c294b2dd04425aa245d5"
+      "sha256": "dd0b795a859c90e5a98230465b11a027af5d36cd922f4f38fd2e3f370b66a962"
     },
     {
       "id": "santa",
       "name": "Santa",
       "file": "characters/santa.json",
-      "sha256": "5f9ebed8b85de5c31c194ecce7275992e5e93549a5673b0327cb95334aa4bad3"
+      "sha256": "c10193f7fd22ff5c6a8e5138d4d4e5f7d6bda6a4f8c295ecace4e4abcb472343"
     },
     {
       "id": "snowman",
       "name": "Snowman",
       "file": "characters/snowman.json",
-      "sha256": "7f6b4107a376289409b5a41a4ebbb46b38e4fcfe14f39451ce57adc63f607dee"
+      "sha256": "10f278336d89b078e13c3d2599434abb7c0b08e3cd3143e880a04e1f68e51921"
     }
   ]
 }

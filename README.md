@@ -10,7 +10,15 @@ Small, data-only animated pixel characters for [Pico Newxie](https://github.com/
 | `rudolph` | Rudolph | Stationary upward-right flight, four galloping poses and a pulsing nose |
 | `snowman` | Snowman | Burl Ives/Sam-inspired derby, green waistcoat, bow tie, bob and blink |
 
-All default to uppercase scrolling **MERRY XMAS!**. These three are bundled with the app and protected from deletion on the Pico. Downloaded updates can override their artwork, but bundled copies remain available if an override is missing or invalid. Other downloaded characters can be deleted. This repository is the editable artwork source; the application contains a versioned offline copy.
+All default to uppercase scrolling **HELLO WORLD!**. These three are bundled with the app and protected from deletion on the Pico. Downloaded updates can override their artwork, but bundled copies remain available if an override is missing or invalid. Other downloaded characters can be deleted. This repository is the editable artwork source; the application contains a versioned offline copy.
+
+## Additional characters
+
+| ID | Character | Animation |
+| --- | --- | --- |
+| `felix` | Felix the Cat | Hand wave, blink and curled-tail swish |
+
+Felix is a removable/downloadable extra, not a protected built-in. His 36×56 black-and-white sprite uses a warm gray background and four frames at up to 3× integer scale, leaving the caption strip clear. Default caption is scrolling HELLO WORLD!; an existing shared Character caption stays unchanged. The artwork follows the approved retro pixel concept, simplified to the display's palette-indexed format. Actual Pico appearance is pending confirmation.
 
 ## Repository
 
@@ -59,7 +67,7 @@ A `palette_cycle` has one existing palette key, 1–8 RGB colors and the same nu
 
 ## Updating Pico Newxie
 
-The app keeps protected starter JSON files in `characters/builtin/` and installed overrides/additions in `characters/downloaded/`. In Character mode, use **Download/update characters** to fetch published artwork. It fetches the catalog and its listed files over certificate-validated HTTPS, checks SHA-256 and the schema, and atomically installs each valid file. Failed downloads preserve existing files. Removing a character from the catalog does not delete it from devices. Existing caption text is retained; defaults are for first entry into Character mode.
+The app keeps protected starter JSON files in `characters/builtin/` and installed overrides/additions in `characters/downloaded/`. In Character mode, use **Check available characters** to fetch catalog metadata only. Select new characters using the checkboxes, then click **Download selected**. Only selected artwork files are fetched over certificate-validated HTTPS, checked against SHA-256/schema, and atomically installed. Installed IDs are excluded; no check or download runs automatically. If nothing new is listed, the page says **No new characters available**. Use the installed-extra checklist and **Remove selected** to remove one or several extras; the three defaults remain protected. Failed downloads preserve existing files. Removing a character from the catalog does not delete it from devices. Existing caption text is retained; defaults are for first entry into Character mode.
 
 App maintainers can refresh the bundled starter copies with `python3 scripts/sync_characters.py` in the Pico Newxie app repository. Built-in IDs are protected by application policy, not a flag controlled by downloaded data.
 
