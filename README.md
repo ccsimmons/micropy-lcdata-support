@@ -29,7 +29,7 @@ There is no executable character code downloaded by the Pico. The Python tools r
 4. Inspect the animation/pixel art and review the resulting diff before publishing.
 5. Commit locally. Push to a public GitHub repository only when explicitly authorized.
 
-No GitHub repository has been created or pushed by this setup. After publishing as `ccsimmons/pico-newxie-characters` on branch `main`, the app's configured raw catalog URL will work:
+The public repository is [ccsimmons/pico-newxie-characters](https://github.com/ccsimmons/pico-newxie-characters), on branch `main`. The app uses this raw catalog URL:
 
 `https://raw.githubusercontent.com/ccsimmons/pico-newxie-characters/main/catalog.json`
 
@@ -59,7 +59,7 @@ A `palette_cycle` has one existing palette key, 1–8 RGB colors and the same nu
 
 ## Updating Pico Newxie
 
-The app keeps protected starter JSON files in `characters/builtin/` and installed overrides/additions in `characters/downloaded/`. In Character mode, use **Download/update characters** after the public repository exists. It fetches the catalog and its listed files over certificate-validated HTTPS, checks SHA-256 and the schema, and atomically installs each valid file. Failed downloads preserve existing files. Removing a character from the catalog does not delete it from devices. Existing caption text is retained; defaults are for first entry into Character mode.
+The app keeps protected starter JSON files in `characters/builtin/` and installed overrides/additions in `characters/downloaded/`. In Character mode, use **Download/update characters** to fetch published artwork. It fetches the catalog and its listed files over certificate-validated HTTPS, checks SHA-256 and the schema, and atomically installs each valid file. Failed downloads preserve existing files. Removing a character from the catalog does not delete it from devices. Existing caption text is retained; defaults are for first entry into Character mode.
 
 App maintainers can refresh the bundled starter copies with `python3 scripts/sync_characters.py` in the Pico Newxie app repository. Built-in IDs are protected by application policy, not a flag controlled by downloaded data.
 
