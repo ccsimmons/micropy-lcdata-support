@@ -4,19 +4,19 @@ Small, data-only animated pixel characters for [Pico Newxie](https://github.com/
 
 ## Starter characters
 
-| ID | Character | Animation |
-| --- | --- | --- |
-| `santa` | Santa | Laughing mouth and head bob |
-| `rudolph` | Rudolph | Stationary upward-right flight, four galloping poses and a pulsing nose |
-| `snowman` | Snowman | Burl Ives/Sam-inspired derby, green waistcoat, bow tie, bob and blink |
+| ID | Character | Version | Animation |
+| --- | --- | --- | --- |
+| `santa` | Santa | 1 | Laughing mouth and head bob |
+| `rudolph` | Rudolph | 1 | Stationary upward-right flight, four galloping poses and a pulsing nose |
+| `snowman` | Snowman | 1 | Burl Ives/Sam-inspired derby, green waistcoat, bow tie, bob and blink |
 
 All default to uppercase scrolling **HELLO WORLD!**. These three are bundled with the app and protected from deletion on the Pico. Downloaded updates can override their artwork, but bundled copies remain available if an override is missing or invalid. Other downloaded characters can be deleted. This repository is the editable artwork source; the application contains a versioned offline copy.
 
 ## Additional characters
 
-| ID | Character | Animation |
-| --- | --- | --- |
-| `felix` | Felix the Cat | White-gloved hand wave, blink and curled-tail swish |
+| ID | Character | Version | Animation |
+| --- | --- | --- | --- |
+| `felix` | Felix the Cat | 2 | White-gloved hand wave, blink and curled-tail swish |
 
 Felix is a removable/downloadable extra, not a protected built-in. His 36×56 black-and-white sprite uses a warm gray background and four frames at up to 3× integer scale, leaving the caption strip clear. The raised hand has a larger white glove, separated finger shapes and palm creases for readability against the black arm. Default caption is scrolling HELLO WORLD!; an existing shared Character caption stays unchanged. The artwork follows the approved retro pixel concept, simplified to the display's palette-indexed format. Actual Pico appearance is pending confirmation.
 
