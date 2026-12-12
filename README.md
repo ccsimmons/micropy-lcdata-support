@@ -16,9 +16,9 @@ All default to uppercase scrolling **HELLO WORLD!**. These three are bundled wit
 
 | ID | Character | Animation |
 | --- | --- | --- |
-| `felix` | Felix the Cat | Hand wave, blink and curled-tail swish |
+| `felix` | Felix the Cat | White-gloved hand wave, blink and curled-tail swish |
 
-Felix is a removable/downloadable extra, not a protected built-in. His 36×56 black-and-white sprite uses a warm gray background and four frames at up to 3× integer scale, leaving the caption strip clear. Default caption is scrolling HELLO WORLD!; an existing shared Character caption stays unchanged. The artwork follows the approved retro pixel concept, simplified to the display's palette-indexed format. Actual Pico appearance is pending confirmation.
+Felix is a removable/downloadable extra, not a protected built-in. His 36×56 black-and-white sprite uses a warm gray background and four frames at up to 3× integer scale, leaving the caption strip clear. The raised hand has a larger white glove, separated finger shapes and palm creases for readability against the black arm. Default caption is scrolling HELLO WORLD!; an existing shared Character caption stays unchanged. The artwork follows the approved retro pixel concept, simplified to the display's palette-indexed format. Actual Pico appearance is pending confirmation.
 
 ## Repository
 
@@ -45,11 +45,12 @@ The root catalog and `characters/` paths must remain intact. If your owner/repo/
 
 ## JSON format, schema 1
 
-Every character has exactly these fields:
+Characters use these fields; version is optional only for legacy schema-1 files (defaults to 1):
 
 | Field | Meaning |
 | --- | --- |
 | `schema` | Integer `1` |
+| `version` | Integer revision 1–65535; increment when artwork/animation changes |
 | `id` | 1–32 lowercase ASCII letters, digits or underscores; matches filename |
 | `name` | Display name, 1–32 printable ASCII characters |
 | `width`, `height` | Logical sprite size, each 1–64 pixels |
@@ -76,3 +77,5 @@ App maintainers can refresh the bundled starter copies with `python3 scripts/syn
 Artwork was originally stored as code-native pixel grids in Pico Newxie. The JSON conversion preserves those grids, laughing/blinking frames and galloping poses. Rudolph follows the user's supplied pixel-art reference. Santa and Snowman are themed character designs; the repository does not assert ownership of third-party character likenesses. No license is assigned by this initialization; choose one before distributing if desired.
 
 Host format validation is available. On-device GitHub download, TLS/clock behavior, RAM usage and updated animation require hardware confirmation. No credentials or tokens belong in this repository.
+
+Character and catalog entries include matching integer versions. New files start at 1; bump the version when revising artwork, then regenerate the catalog. Felix’s clearer white-gloved hand is version 2. The Pico lists version columns and offers only missing IDs or newer versions; all downloads/updates remain explicitly selected. Legacy unversioned files count as version 1.

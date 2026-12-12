@@ -18,8 +18,10 @@ def color(value):
 
 def validate(data, expected_id=None):
     fields = {'schema','id','name','width','height','palette','background','frames','sequence','max_scale','caption','palette_cycle'}
-    if not isinstance(data, dict) or set(data) != fields or type(data['schema']) is not int or data['schema'] != 1:
+    if not isinstance(data, dict) or set(data) - {'version'} != fields or type(data['schema']) is not int or data['schema'] != 1:
         raise ValueError('Unsupported character format')
+    if not integer(data.get('version',1),1,65535):
+        raise ValueError('Invalid character version')
     if not valid_id(data['id']) or (expected_id is not None and data['id'] != expected_id):
         raise ValueError('Invalid character ID')
     if not isinstance(data['name'], str) or not 1 <= len(data['name']) <= 32 or any(not 32 <= ord(c) <= 126 for c in data['name']):
@@ -66,8 +68,10 @@ def validate_catalog(data):
         raise ValueError('Invalid catalog size')
     seen=set()
     for item in items:
-        if not isinstance(item,dict) or set(item)!={'id','name','file','sha256'} or not valid_id(item['id']) or item['id'] in seen:
+        if not isinstance(item,dict) or set(item)-{'version'}!={'id','name','file','sha256'} or not valid_id(item['id']) or item['id'] in seen:
             raise ValueError('Invalid catalog entry')
+        if not integer(item.get('version',1),1,65535):
+            raise ValueError('Invalid catalog version')
         seen.add(item['id'])
         if item['file']!='characters/'+item['id']+'.json' or not isinstance(item['name'],str) or not 1<=len(item['name'])<=32:
             raise ValueError('Invalid catalog file')

@@ -11,7 +11,7 @@ for path in sorted((ROOT/'characters').glob('*.json')):
     if len(raw)>MAX_BYTES:
         raise ValueError('File too large: '+path.name)
     data=validate(json.loads(raw),path.stem)
-    items.append(dict(id=data['id'],name=data['name'],file='characters/'+path.name,
+    items.append(dict(id=data['id'],name=data['name'],version=data.get('version',1),file='characters/'+path.name,
                       sha256=hashlib.sha256(raw).hexdigest()))
 if not 1<=len(items)<=MAX_CHARACTERS:
     raise ValueError('Catalog must contain 1–16 characters')
