@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 8,
+  "revision": 9,
   "category": "modules",
   "items": [
     {
@@ -69,9 +69,9 @@
     {
       "id": "seasons",
       "name": "Seasons",
-      "version": 1,
-      "manifest": "modules/seasons/1/manifest.json",
-      "sha256": "3b8a6df5e05dcbcb40051328fc0b0fdbf1386a6b7745183a008fa0025756e3cc"
+      "version": 2,
+      "manifest": "modules/seasons/2/manifest.json",
+      "sha256": "95c00a2c609d80149a56eca8c71e7f70c4639c19d0be0f32d505e4511a8fb303"
     },
     {
       "id": "timer",

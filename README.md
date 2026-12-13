@@ -18,7 +18,7 @@ Modules and their downloadable content for
 | [HAL](modules/hal/1/manifest.json) | 1 | Animated HAL eye |
 | [Hourglass](modules/hourglass/2/manifest.json) | 2 | One-minute sand animation |
 | [Moon Phase](modules/moon_phase/1/manifest.json) | 1 | Moon phase display |
-| [Seasons](modules/seasons/1/manifest.json) | 1 | Spring, summer, fall and winter scenes |
+| [Seasons](modules/seasons/2/manifest.json) | 2 | Spring, summer, fall and winter scenes |
 | [Timer](modules/timer/1/manifest.json) | 1 | Configurable timer |
 | [Video Game](modules/video_game/1/manifest.json) | 1 | Automated arcade-style demos |
 | [Weather](modules/weather/1/manifest.json) | 1 | Weather display |

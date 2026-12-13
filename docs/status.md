@@ -367,3 +367,12 @@ items; random download counts exclude bundled defaults. Initial core builds
 still contain only HAL/Weather/Character. Existing published bird data and
 module versions remain unchanged. Tests cover default photo integrity, protected
 removal and the 97-item optional download count. No publication or device test.
+
+
+Seasons v2 reduces compilation/allocation peaks by splitting the four scenes
+into separate declared Python resources. Only the selected scene namespace is
+retained; changing scenes releases it before loading the next. V1 is unchanged.
+Motivated by a user-reported MemoryError on Pico 2 W firmware 1.29; physical
+resolution remains unverified. Support validation, app package integration, 257
+host tests and both target builds passed. User approved committing/publishing
+Seasons v2 on 2026-12-13.

@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "seasons",
+  "name": "Seasons",
+  "description": "Seasonal animations with one scene renderer loaded at a time",
+  "author": "ccsimmons",
+  "version": 2,
+  "api": 1,
+  "min_lcdata": "0.2.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "fall.py",
+      "bytes": 1356,
+      "sha256": "ce02567d627c60bb84e5ac5788cba047e5681b8002d68252d411db8121f1028a"
+    },
+    {
+      "path": "module.py",
+      "bytes": 5576,
+      "sha256": "774cba2487d80ac6139226aca7fb55329b30cafb44c98c02445de660d20a13a6"
+    },
+    {
+      "path": "spring.py",
+      "bytes": 1197,
+      "sha256": "469d76860041dd5a4a2e1d76c3067facdfb05a7fdd57dc814a10629b2d7115e4"
+    },
+    {
+      "path": "summer.py",
+      "bytes": 1744,
+      "sha256": "1d9c01677e5f5459841fccb230dd3163e7556d1266ffa4214355f92c93691e2e"
+    },
+    {
+      "path": "winter.py",
+      "bytes": 1392,
+      "sha256": "369e25144eaa17990a1298a97c94cc8165a8c7e93a74c8d58a35b5cc6fe325a3"
+    }
+  ]
+}
