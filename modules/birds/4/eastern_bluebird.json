@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "eastern_bluebird",
+  "name": "Eastern Bluebird",
+  "habitat": "Open woodlands",
+  "food": "Insects and fruit",
+  "nesting": "Tree cavity",
+  "conservation": "Low Concern",
+  "conservation_system": "IUCN global status",
+  "image": {
+    "path": "eastern_bluebird.rgb565",
+    "width": 80,
+    "height": 80,
+    "encoding": "rgb565_be"
+  },
+  "credits": {
+    "author": "Sandysphotos2009",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sialia_sialis_-Michigan,_USA_-pair-8c.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Sialia_sialis_-Michigan%2C_USA_-pair-8c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "modifications": "Cropped to a square and resized to 80x80; converted to RGB565; photograph unretouched."
+  },
+  "facts_source": "https://en.wikipedia.org/w/index.php?oldid=1388380774",
+  "source_checked": "2026-12-13"
+}

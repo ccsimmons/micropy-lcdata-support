@@ -376,3 +376,14 @@ Motivated by a user-reported MemoryError on Pico 2 W firmware 1.29; physical
 resolution remains unverified. Support validation, app package integration, 257
 host tests and both target builds passed. User approved committing/publishing
 Seasons v2 on 2026-12-13.
+
+
+Prepared Birds v4 and Fishbowl v2 after user-reported Pico 2 W MemoryErrors in
+HTTP and module execution during AP use. Birds reads photos directly into a
+mutable buffer and avoids loading an initial photo twice. Fishbowl splits its
+compiler input into smaller simulation/render resources. Both require core
+0.6.1; existing versions remain unchanged. No publication or hardware validation.
+
+User approved committing and publishing both repositories on 2026-12-13.
+Birds v4/Fishbowl v2 validation, core package integration, 263 host tests and both
+target builds passed. Pico memory-failure resolution still requires device retry.

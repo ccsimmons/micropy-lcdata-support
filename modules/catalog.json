@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "revision": 9,
+  "revision": 10,
   "category": "modules",
   "items": [
     {
       "id": "birds",
       "name": "Birds",
-      "version": 3,
-      "manifest": "modules/birds/3/manifest.json",
-      "sha256": "719e7e841301575694d92e2797365a9b6bec3b36e26409315e3034f07bffefd9"
+      "version": 4,
+      "manifest": "modules/birds/4/manifest.json",
+      "sha256": "085fc40a0d5ac643fe948536a67ed029ca1b81c98d7d08334126ff9cdafe37d9"
     },
     {
       "id": "character",
@@ -41,9 +41,9 @@
     {
       "id": "fishbowl",
       "name": "Fishbowl",
-      "version": 1,
-      "manifest": "modules/fishbowl/1/manifest.json",
-      "sha256": "9fce6b0c04e1ce966eef6f414e5ac07e5e6779d04d788fbc90c651ce64f9ba09"
+      "version": 2,
+      "manifest": "modules/fishbowl/2/manifest.json",
+      "sha256": "d2686756e3d46ec2a52322d6a07715165efb60a325717952369d045ce4fbe2e8"
     },
     {
       "id": "hal",

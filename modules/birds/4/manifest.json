@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "birds",
+  "name": "Birds",
+  "description": "Real-photo bird cards with single-bird or timed-cycle display.",
+  "author": "LCData contributors",
+  "version": 4,
+  "api": 1,
+  "min_lcdata": "0.6.1",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "bald_eagle.json",
+      "bytes": 992,
+      "sha256": "dda9a4eaf2250b6901f1324ef51d46f6b1047251f930697397cdcf0527046b95"
+    },
+    {
+      "path": "bald_eagle.rgb565",
+      "bytes": 12800,
+      "sha256": "95cb7c92d782d282bf256239e9a30111eb935bf74bdbdf2a1b2929a2eee89f1a"
+    },
+    {
+      "path": "eastern_bluebird.json",
+      "bytes": 1024,
+      "sha256": "3f025ef4a53ad354e5fb1a935f55e2f553e6b40f3aa8d1d25dbc5413c5168393"
+    },
+    {
+      "path": "eastern_bluebird.rgb565",
+      "bytes": 12800,
+      "sha256": "c00b3a4063b76c91e128f9135eae62c98ef171a5c5b0e184f5eacf35441f2862"
+    },
+    {
+      "path": "module.py",
+      "bytes": 6371,
+      "sha256": "95810f1c1d073045d9f28f1fa337092a15ae1b6675f968c8bf6998a2f47fb1b2"
+    },
+    {
+      "path": "northern_cardinal.json",
+      "bytes": 1033,
+      "sha256": "2d6b87646c5bd792423604d0e407863fdfaa7460fa2aec7e7d047a82a60ce822"
+    },
+    {
+      "path": "northern_cardinal.rgb565",
+      "bytes": 12800,
+      "sha256": "379d102d156ffa76faa48ddf4cc3f9d73468adac7ad003ca094376aa48116b84"
+    }
+  ],
+  "library": {
+    "id": "birds",
+    "name": "Birds",
+    "format": "json_v1",
+    "selection": "bird",
+    "default": "northern_cardinal",
+    "bundled": [
+      {
+        "id": "bald_eagle",
+        "name": "Bald Eagle",
+        "entry": "bald_eagle.json"
+      },
+      {
+        "id": "eastern_bluebird",
+        "name": "Eastern Bluebird",
+        "entry": "eastern_bluebird.json"
+      },
+      {
+        "id": "northern_cardinal",
+        "name": "Northern Cardinal",
+        "entry": "northern_cardinal.json"
+      }
+    ]
+  }
+}

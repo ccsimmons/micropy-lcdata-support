@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "fishbowl",
+  "name": "Fishbowl",
+  "description": "Fishbowl operating mode for LCData",
+  "author": "ccsimmons",
+  "version": 2,
+  "api": 1,
+  "min_lcdata": "0.6.1",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "module.py",
+      "bytes": 6608,
+      "sha256": "ad192ef0cd7182ce18bea4f8564dc093cf4aae0cbeba3b3fc3d73fed581c03b9"
+    },
+    {
+      "path": "render.py",
+      "bytes": 4515,
+      "sha256": "c557786acf595a5a0771565ab3c114c4ed2edf2a8d47fed67f9355d8079adc67"
+    },
+    {
+      "path": "simulation.py",
+      "bytes": 4213,
+      "sha256": "05e5be764843cd49e041d5de5d5c3b98759cbaf3b6bd21d9b215b67b2dfaa9ad"
+    }
+  ]
+}
