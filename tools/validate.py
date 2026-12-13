@@ -55,6 +55,7 @@ for name in result.stdout.splitlines():
         raise ValueError('Committed package versions are immutable: '+name)
 subprocess.run([sys.executable,str(ROOT/'tools/test_games.py')],check=True)
 subprocess.run([sys.executable,str(ROOT/'tools/test_birds.py')],check=True)
+subprocess.run([sys.executable,str(ROOT/'tools/test_skylines.py')],check=True)
 print('Validated root endpoints, seven characters, package catalogs/schemas/checksums and immutable release files')
 
 for file in (ROOT/'downloadables/characters').glob('*.json'):

@@ -18,6 +18,12 @@
       "name": "Birds",
       "format": "json_v1",
       "catalog": "downloadables/birds/catalog.json"
+    },
+    {
+      "id": "cities",
+      "name": "Cities",
+      "format": "json_v1",
+      "catalog": "downloadables/cities/catalog.json"
     }
   ]
 }

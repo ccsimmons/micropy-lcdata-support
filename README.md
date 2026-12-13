@@ -11,6 +11,7 @@ Modules and their downloadable content for
 | --- | --- | --- |
 | [Birds](modules/birds/1/manifest.json) | 1 | Real bird photographs and facts; show one bird or cycle through installed birds |
 | [Character](modules/character/2/manifest.json) | 2 | Animated characters with configurable captions |
+| [City Skylines](modules/city_skylines/1/manifest.json) | 1 | Selectable animated city skylines with downloadable cities |
 | [Christmas Tree](modules/christmas_tree/1/manifest.json) | 1 | Animated Christmas tree |
 | [Fireplace](modules/fireplace/2/manifest.json) | 2 | Procedural fireplace animation |
 | [Fishbowl](modules/fishbowl/1/manifest.json) | 1 | Animated fishbowl |
@@ -40,6 +41,13 @@ Requires LCData 0.4.0 or later.
 Snowman, Felix, Snoopy, WALL-E and Pac-Man. Santa, Rudolph and Snowman are protected
 starter artwork. Character artwork is data only.
 
+#### City Skylines content
+
+Atlanta, Chicago and NYC are protected defaults included with the module.
+[LA, Paris and London](downloadables/cities/catalog.json) are downloadable and
+removable. Animated landmarks include Atlanta's SkyView wheel and NYC's blinking
+Empire State mast. See [City Skylines](docs/city-skylines.md). Requires LCData 0.5.0.
+
 #### Hourglass and Timer content
 
 [Amber theme](themes/amber/1/manifest.json): amber text on a dark background.
@@ -67,6 +75,7 @@ Raw base: `https://raw.githubusercontent.com/ccsimmons/micropy-lcdata-support/ma
 | `downloadables/catalog.json` | Discovery index for module-owned content libraries |
 | `downloadables/birds/catalog.json` | Birds module cards |
 | `downloadables/characters/catalog.json` | Character module artwork |
+| `downloadables/cities/catalog.json` | City Skylines module cities |
 | `downloadables/games/catalog.json` | Video Game module demos |
 | `themes/catalog.json` | Themes for supported modules |
 

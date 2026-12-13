@@ -80,6 +80,7 @@ def validate_manifest(data, category, expected=None):
     if 'library' in data:
         require(category=='modules', 'Only modules declare libraries')
         validate_library(data['library'])
+        require(all(item['entry'] in paths for item in data['library'].get('bundled',[])), 'Undeclared bundled entry')
     if expected is not None:
         require(all(data[k]==expected[k] for k in ('id','name','version')), 'Catalog/manifest mismatch')
     return data
@@ -113,12 +114,22 @@ def package_category(category):
 
 
 def validate_library(data):
-    require(isinstance(data,dict) and set(data)=={'id','name','format','selection','default'}, 'Invalid module library')
+    require(isinstance(data,dict) and set(data) in ({'id','name','format','selection','default'},{'id','name','format','selection','default','bundled'}), 'Invalid module library')
     require(valid_id(data['id']) and data['id'] not in ('modules','themes','settings','installed'), 'Invalid library ID')
     require(isinstance(data['name'],str) and 1<=len(data['name'])<=48 and all(32<=ord(c)<=126 for c in data['name']), 'Invalid library name')
     require(data['format'] in ('character_v1','python_v1','json_v1'), 'Unsupported library format')
     require(valid_id(data['selection']) and valid_id(data['default']), 'Invalid library selection')
     require((data['id']=='characters')==(data['format']=='character_v1'), 'Character format/endpoint mismatch')
+    if 'bundled' in data:
+        require(data['format']=='json_v1' and isinstance(data['bundled'],list) and 1<=len(data['bundled'])<=8, 'Invalid bundled library')
+        seen=set()
+        for item in data['bundled']:
+            require(isinstance(item,dict) and set(item)=={'id','name','entry'}, 'Invalid bundled item')
+            require(valid_id(item['id']) and item['id'] not in seen, 'Invalid bundled ID')
+            seen.add(item['id'])
+            require(isinstance(item['name'],str) and 1<=len(item['name'])<=48 and all(32<=ord(c)<127 for c in item['name']), 'Invalid bundled name')
+            require(relative_path(item['entry']).endswith('.json'), 'Invalid bundled entry')
+        require(data['default'] in seen, 'Default must be bundled')
     return data
 
 
@@ -129,6 +140,7 @@ def package_prefix(category):
 
 def validate_library_package(manifest,definition):
     require(manifest['category']==definition['id'], 'Library package/category mismatch')
+    require(manifest['id'] not in [item['id'] for item in definition.get('bundled',[])], 'Bundled content cannot be replaced by a download')
     suffix='.json' if definition['format']=='json_v1' else '.py'
     require(manifest['entry'].endswith(suffix), 'Library entry/format mismatch')
     if suffix=='.json':require(all(not f['path'].endswith(('.py','.mpy')) for f in manifest['files']), 'JSON libraries must not contain executable code')

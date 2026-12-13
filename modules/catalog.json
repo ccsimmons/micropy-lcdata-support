@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 5,
+  "revision": 6,
   "category": "modules",
   "items": [
     {
@@ -23,6 +23,13 @@
       "version": 1,
       "manifest": "modules/christmas_tree/1/manifest.json",
       "sha256": "b2d029a51c76b6ba58ff90be2313aa3636246ad31716c33fc3ae15894b6e3d48"
+    },
+    {
+      "id": "city_skylines",
+      "name": "City Skylines",
+      "version": 1,
+      "manifest": "modules/city_skylines/1/manifest.json",
+      "sha256": "38b15ff0ee84ddaf62e1c3974ce9f6bc0c178b3cd9dd4fc43a7e7ca7023985d1"
     },
     {
       "id": "fireplace",

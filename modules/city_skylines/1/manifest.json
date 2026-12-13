@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "city_skylines",
+  "name": "City Skylines",
+  "description": "Animated landmark skyline.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.5.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "atlanta.json",
+      "bytes": 398,
+      "sha256": "2873740c96ba8aafe6726c402973d825bb10c3c5fcec9ba8bc012dc729a15f21"
+    },
+    {
+      "path": "chicago.json",
+      "bytes": 359,
+      "sha256": "a55745cdfbf99657f2737730140daa9fe2f62b6d49444159cb141e999f391507"
+    },
+    {
+      "path": "module.py",
+      "bytes": 6683,
+      "sha256": "5352d4a6524683b21787e8e88dca29bf46472257f87372c1f895212bcb7bc89f"
+    },
+    {
+      "path": "nyc.json",
+      "bytes": 347,
+      "sha256": "465a0076cdbfc960827d9116eb4a84b46ae7b589c8f4bed5a018ed3101739523"
+    }
+  ],
+  "library": {
+    "id": "cities",
+    "name": "Cities",
+    "format": "json_v1",
+    "selection": "city",
+    "default": "atlanta",
+    "bundled": [
+      {
+        "id": "atlanta",
+        "name": "Atlanta",
+        "entry": "atlanta.json"
+      },
+      {
+        "id": "chicago",
+        "name": "Chicago",
+        "entry": "chicago.json"
+      },
+      {
+        "id": "nyc",
+        "name": "NYC",
+        "entry": "nyc.json"
+      }
+    ]
+  }
+}

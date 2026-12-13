@@ -327,3 +327,24 @@ and both builds pass (56 Pico / 55 XIAO files). Five bird tests cover every card
 layout/credit presence, timing, empty/removal and invalid settings. Preserved
 concurrent HAL defaults, protected-starter builds, USB deployment and logging/
 recovery work. Publication is authorized; no hardware validation performed.
+
+## City Skylines completed locally — 2026-12-13
+
+Added City Skylines v1 with three protected module-owned JSON defaults (Atlanta,
+Chicago, NYC) and three downloadable/removable city packages (LA, Paris, London).
+Six original pixel scenes include animated landmarks, windows, reflections and
+traffic. All six LCD previews inspected. Module requires core 0.5.0.
+
+The generic json_v1 library contract optionally declares up to eight bundled
+JSON defaults. Core verifies declared paths, hashes and sizes, exposes defaults
+through shared selection controls, and preserves them during individual/bulk
+removal. Downloads cannot replace bundled IDs. No city-specific endpoint/service,
+new protected module ID or extra initial-deployment package is required.
+
+Three scene tests and four core bundled-library tests pass, including actual web
+selection/removal actions, reload persistence, integrity rejection and preserving
+defaults during Remove All. All 209 current app tests, syntax, local support
+package integration and both target builds pass (60 Pico / 59 XIAO files; current
+checkout also contains separate branding work). Shared validators match. Existing
+published releases remain unchanged. Feature remains uncommitted/unpublished;
+no hardware validation or deployment performed.

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "category": "cities",
+  "items": [
+    {
+      "id": "la",
+      "name": "LA",
+      "version": 1,
+      "manifest": "downloadables/cities/la/1/manifest.json",
+      "sha256": "9352924c37582e7a621cabb50a527b7fd5d63c6477aac09fb19ee03bffa1fe36"
+    },
+    {
+      "id": "london",
+      "name": "London",
+      "version": 1,
+      "manifest": "downloadables/cities/london/1/manifest.json",
+      "sha256": "1bee8dfdc5e920d4dd435574b2491a90961521dcef690274fb18ad5a4fdcf7c0"
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "version": 1,
+      "manifest": "downloadables/cities/paris/1/manifest.json",
+      "sha256": "8a15d525ca6e5a4d6ebb5804eb34d1da592755d32ffc6382c3e4302702f7d5a3"
+    }
+  ]
+}

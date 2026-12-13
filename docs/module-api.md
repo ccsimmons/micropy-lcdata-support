@@ -107,3 +107,17 @@ has been inferred from host checks.
 Generic `json_v1` libraries use the same package registry, installer and controls,
 loading bounded JSON with no executable files; `python_v1` libraries load verified
 Python namespaces. New library IDs require no module-specific core service.
+
+
+## Bundled library defaults — LCData 0.5.0
+
+A `json_v1` module library may add `bundled`, a list of up to eight
+`{id, name, entry}` items. Each entry is a declared `.json` resource in the
+module package, and the library default must name one bundled item. Core merges
+these into the ordinary installed library catalog with `protected: true`.
+`context.library.load(id)` verifies the module resource size/checksum before
+reading it. Individual removal and Remove All preserve these resources;
+downloaded packages cannot shadow their IDs. The resources share the module's
+version and lifecycle, rather than creating extra registry entries or a second
+storage location. Use self-contained JSON for bundled defaults; binary
+`resource()` remains for downloaded packages. See [City Skylines](city-skylines.md).
