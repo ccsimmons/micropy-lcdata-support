@@ -3,7 +3,7 @@ from pathlib import Path
 import ast,json,sys,types,unittest
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[1]
-MODULE=ROOT/'modules/birds/1/module.py'
+MODULE=ROOT/'modules/birds/2/module.py'
 
 class Photo:
     def __init__(self,data,w,h,fmt):self.data,self.width,self.height=data,w,h

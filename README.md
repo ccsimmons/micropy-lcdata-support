@@ -9,7 +9,7 @@ Modules and their downloadable content for
 
 | Module | Version | Description |
 | --- | --- | --- |
-| [Birds](modules/birds/1/manifest.json) | 1 | Real bird photographs and facts; show one bird or cycle through installed birds |
+| [Birds](modules/birds/2/manifest.json) | 2 | Real bird photographs and facts; show one bird or cycle through installed birds |
 | [Character](modules/character/2/manifest.json) | 2 | Animated characters with configurable captions |
 | [City Skylines](modules/city_skylines/1/manifest.json) | 1 | Selectable animated city skylines with downloadable cities |
 | [Christmas Tree](modules/christmas_tree/1/manifest.json) | 1 | Animated Christmas tree |

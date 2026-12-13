@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "birds",
+  "name": "Birds",
+  "description": "Real-photo bird cards with single-bird or timed-cycle display.",
+  "author": "LCData contributors",
+  "version": 2,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "module.py",
+      "bytes": 6191,
+      "sha256": "cb3e8ae6221c227da3801d3354150e55f3e2062029919870d06c7a8b0062376e"
+    }
+  ],
+  "library": {
+    "id": "birds",
+    "name": "Birds",
+    "format": "json_v1",
+    "selection": "bird",
+    "default": "northern_cardinal"
+  }
+}

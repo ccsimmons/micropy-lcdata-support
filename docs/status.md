@@ -348,3 +348,10 @@ package integration and both target builds pass (60 Pico / 59 XIAO files; curren
 checkout also contains separate branding work). Shared validators match. Existing
 published releases remain unchanged. Feature remains uncommitted/unpublished;
 no hardware validation or deployment performed.
+
+
+## Birds photo spacing — local v2
+
+Added eight pixels below the bird photo before the facts. All 100 cards still
+fit above the credits footer; five bird tests and full support validation pass.
+Published v1 files remain unchanged. Birds v2 is local and unpublished.
