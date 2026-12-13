@@ -9,7 +9,7 @@ Modules and their downloadable content for
 
 | Module | Version | Description |
 | --- | --- | --- |
-| [Birds](modules/birds/2/manifest.json) | 2 | Real bird photographs and facts; show one bird or cycle through installed birds |
+| [Birds](modules/birds/3/manifest.json) | 3 | Real bird photographs and facts; show one bird or cycle through installed birds |
 | [Character](modules/character/2/manifest.json) | 2 | Animated characters with configurable captions |
 | [City Skylines](modules/city_skylines/1/manifest.json) | 1 | Selectable animated city skylines with downloadable cities |
 | [Christmas Tree](modules/christmas_tree/1/manifest.json) | 1 | Animated Christmas tree |
@@ -26,14 +26,14 @@ Modules and their downloadable content for
 #### Birds content
 
 [100 downloadable bird cards](downloadables/birds/catalog.json), each with an
-80×80 photograph, name, habitat, food, nesting and conservation category. Install
-individual birds or download 1–99 random birds; Remove All clears installed birds.
+80×80 photograph, name, habitat, food, nesting and conservation category. Bald Eagle, Eastern Bluebird and Northern Cardinal are protected defaults included
+with the module. Install additional individual birds or download 1–99 random birds; Remove All clears installed birds.
 Display one bird or cycle at a configured duration. The full collection contains
 about 1.45 MB of package data, plus catalog and filesystem overhead.
 
 Photo and data credits appear at the bottom of the Birds page and on the LCD.
 See [Birds details](docs/birds.md) and [photo credits](downloadables/birds/CREDITS.md).
-Requires LCData 0.4.0 or later.
+Requires LCData 0.5.1 or later.
 
 #### Character content
 

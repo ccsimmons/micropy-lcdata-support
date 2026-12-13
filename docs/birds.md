@@ -1,7 +1,9 @@
-# Birds — local LCData 0.4.0 feature
+# Birds
 
 Birds is an optional module with 100 North American bird cards, emphasizing
-familiar eastern species. Each individually installable package contains a real
+familiar eastern species. Birds v3 requires LCData 0.5.1 and includes protected
+Bald Eagle, Eastern Bluebird and Northern Cardinal defaults with offline photos
+and full credits. The other 97 birds are optional downloads. Each card contains a real
 80×80 photograph plus name, habitat, food, nesting and conservation labels.
 The photos are cropped/resized photographs, not generated approximations.
 
@@ -13,18 +15,19 @@ choose **Cycle installed birds**, with **Seconds per bird** from 1 to 3600
 advances in active rendered time and never writes a setting every frame.
 Only the current photo remains loaded. An empty library shows Download birds.
 
-**Check available birds** lists individual downloads. **Download random birds**
+**Check Available** lists individual downloads. **Download Random**
 first checks the catalog and selects exactly the requested number of uninstalled,
-compatible birds without replacement. The editable count is 1–99 and is remembered
+birds without replacement; compatibility is checked during installation. The editable count is 1–99 and is remembered
 per module in the browser. If fewer birds remain, it reports that count and asks
 for a smaller number. Existing birds are never counted as new random downloads.
 Downloads run as one serialized job. Completed birds survive a later network,
 checksum, storage or cancellation failure; incomplete staged files are discarded.
 
 Remove individual birds or use **Remove All** (with a browser confirmation).
-This removes bird content while retaining the module and its display preferences.
+This removes downloaded extras while retaining the three protected defaults,
+the module and its display preferences.
 Removed birds stay removed across restart and are never automatically reseeded.
-The shared Remove All implementation preserves protected content in other libraries.
+The shared Remove All implementation preserves protected content in every library.
 
 Photo author, image license, modification note and links to the photograph,
 license and data reference appear at the bottom of the module page for the
@@ -73,7 +76,7 @@ The initial build still includes only protected starter content; Birds and its
 cards are optional downloads. Prior HAL default, deployment, recovery and logging
 work is preserved. No commit, push, live publication, MicroPython execution or
 physical-device validation has been performed for Birds. Publish the matching
-core 0.4.0 and support changes before using these new downloads on a device.
+core 0.5.1 and support changes before using these new downloads on a device.
 
 Publisher regeneration uses `tools/birds/build_collection.py` with Pillow 13 in
 a host environment. It caches source downloads outside the repository and refuses

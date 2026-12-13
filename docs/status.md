@@ -355,3 +355,15 @@ no hardware validation or deployment performed.
 Added eight pixels below the bird photo before the facts. All 100 cards still
 fit above the credits footer; five bird tests and full support validation pass.
 Published v1 files remain unchanged. Birds v2 is local and unpublished.
+
+
+## Birds v3 protected defaults — local implementation
+
+Bundled Bald Eagle, Eastern Bluebird and Northern Cardinal cards/photos/credits
+in Birds v3 (requires core 0.5.1). The existing collection has no raven. Uses
+generic bundled library resources and protection, with no bird-specific core
+policy. Core resource() now verifies declared binary module files for bundled
+items; random download counts exclude bundled defaults. Initial core builds
+still contain only HAL/Weather/Character. Existing published bird data and
+module versions remain unchanged. Tests cover default photo integrity, protected
+removal and the 97-item optional download count. No publication or device test.

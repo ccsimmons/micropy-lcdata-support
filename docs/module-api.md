@@ -121,3 +121,9 @@ downloaded packages cannot shadow their IDs. The resources share the module's
 version and lifecycle, rather than creating extra registry entries or a second
 storage location. Use self-contained JSON for bundled defaults; binary
 `resource()` remains for downloaded packages. See [City Skylines](city-skylines.md).
+
+
+LCData 0.5.1 extends `context.library.resource(id, path)` to bundled items.
+Resources must be declared in the owning module manifest and match its size/hash,
+allowing bundled JSON cards with binary photos. Random downloads exclude bundled
+IDs. Birds v3 uses this generic API for three protected offline photo cards.
