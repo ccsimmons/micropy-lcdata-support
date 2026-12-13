@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "eastern_phoebe",
+  "name": "Eastern Phoebe",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1057,
+      "sha256": "257e9620858bd4698ceef4e3280d77fc6f6e299e4c22a4d411ea633ba0a661b5"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "b08658a517c184c1dd28fdb8d4f95b2f0175f14fb651cdf9647be4ae3b69aa82"
+    }
+  ]
+}

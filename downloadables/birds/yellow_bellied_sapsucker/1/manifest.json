@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "yellow_bellied_sapsucker",
+  "name": "Yellow-bellied Sapsucker",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1030,
+      "sha256": "ff3ad606fb740471cf2b89b7d4c9afe369c7184bbc3fc8ae799f895c0fafa0ab"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "53388fe544dd33c08f45f4a4fa755bc7702eec5a1bf122276f6a197e58a20585"
+    }
+  ]
+}

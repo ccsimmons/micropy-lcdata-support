@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "blue_headed_vireo",
+  "name": "Blue-headed Vireo",
+  "habitat": "Mixed forests",
+  "food": "Insects",
+  "nesting": "Tree",
+  "conservation": "Low Concern",
+  "conservation_system": "IUCN global status",
+  "image": {
+    "path": "photo.rgb565",
+    "width": 80,
+    "height": 80,
+    "encoding": "rgb565_be"
+  },
+  "credits": {
+    "author": "Andy Reago & Chrissy McClarren",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue-headed_Vireo_(8088895251).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Blue-headed_Vireo_%288088895251%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "modifications": "Cropped to a square and resized to 80x80; converted to RGB565; photograph unretouched."
+  },
+  "facts_source": "https://en.wikipedia.org/w/index.php?oldid=1380656587",
+  "source_checked": "2026-12-13"
+}

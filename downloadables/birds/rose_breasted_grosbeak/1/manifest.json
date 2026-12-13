@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "rose_breasted_grosbeak",
+  "name": "Rose-breasted Grosbeak",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 990,
+      "sha256": "0d77a351fb838180cf941fee0ebf1d37cf0ffeead204489ae6fde6a9ca7c3354"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "02f61863d7e51cc82a640e263fb5b98fa7e13ef9bce6403ec0e3a256d86a41de"
+    }
+  ]
+}

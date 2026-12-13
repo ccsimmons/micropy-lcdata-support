@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "white_crowned_sparrow",
+  "name": "White-crowned Sparrow",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1000,
+      "sha256": "ce229bb2bb54cc3b6ce6d4fa47d22c3893bd9a45546e14e2c5beea22dd042497"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "aaa07a843f3894266d1932f5409a699f26e10e4254e580eb8c698833dd5e5cd9"
+    }
+  ]
+}

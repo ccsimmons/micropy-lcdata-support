@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "house_sparrow",
+  "name": "House Sparrow",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1009,
+      "sha256": "ef00c4f6a87dbe8ba0dbeaa4870f759c85ede4d5c2aee2639584c59d372df1a1"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "fdf1d59875868dbc2cd118600fc5d2658aee55306508912f3ac8f5cfd2af3971"
+    }
+  ]
+}

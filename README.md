@@ -118,3 +118,15 @@ Character artwork bytes, versions and schema remain unchanged; device artwork
 storage and saved caption paths remain in place. Deploy core 0.3.0 with Character
 v2. Host checks passed. The user authorized publication on 2026-12-13; device
 validation remains pending.
+
+## Birds — local 0.4.0 feature
+
+Added optional Birds and 100 real-photo cards under `downloadables/birds/`.
+Select one bird or cycle installed birds at a configured duration; download
+1–99 random uninstalled birds or Remove All. Photo and data credits appear at
+the bottom of the Birds page and LCD card. The collection is about 1.45 MB of
+package data plus metadata/filesystem overhead. See [Birds](docs/birds.md) and
+[photo credits](downloadables/birds/CREDITS.md). Shared infrastructure supports
+larger JSON libraries and verified image resources. All card tests, 186 app tests,
+package integration and both builds pass. Publication is authorized; device validation remains pending. Initial builds
+retain only protected starter content.

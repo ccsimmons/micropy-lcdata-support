@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "white_breasted_nuthatch",
+  "name": "White-breasted Nuthatch",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1022,
+      "sha256": "38041ee989e0142e18e7802ddd74c2799d60e0f25f02ca5ea55392f8ff2b012a"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "fc84181e1c46fd62dbf6090d37a61929363c947c88b7229c74e4099d01fad3e2"
+    }
+  ]
+}

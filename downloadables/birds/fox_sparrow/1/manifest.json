@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "fox_sparrow",
+  "name": "Fox Sparrow",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 976,
+      "sha256": "1825c31b9cec8cc27eed0769417ec4fdd18f6ec056b2e917c79b13e2284cc458"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "17beb3768d3ad522d8eaca11a3956b6b65844cc1ef24d1563c4e08dc3c2570a0"
+    }
+  ]
+}

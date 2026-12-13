@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "american_redstart",
+  "name": "American Redstart",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 997,
+      "sha256": "fd45535c67df18843f69c60fb76ec62336d21727b5ff31ddde8e684e5423d8a5"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "8cc20b5cce5e86001a15391560ee35795eadb9bcefd983120057aed1e3b021df"
+    }
+  ]
+}

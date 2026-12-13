@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "great_blue_heron",
+  "name": "Great Blue Heron",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 957,
+      "sha256": "170a05bd9f52755faa06eacb38c06ced7531e10de089a064f04ef6a0ceff520c"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "123de5ccb7a33c84ea3d431bdfb923471feb9595f8027c0e1fc22216c7476a76"
+    }
+  ]
+}

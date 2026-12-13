@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "eastern_kingbird",
+  "name": "Eastern Kingbird",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1008,
+      "sha256": "22d1d2bd31cc01a36167ad133696e8c801dc7b1a23d0a3d9ac43a1822a8cf2eb"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "7ed3151a041e5d85f94327112bb37e98d0e3ef45565843d433c205d305100fa1"
+    }
+  ]
+}

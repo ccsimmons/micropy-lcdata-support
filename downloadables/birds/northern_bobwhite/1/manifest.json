@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "northern_bobwhite",
+  "name": "Northern Bobwhite",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1025,
+      "sha256": "43b3fa2539a4e68f3c6cc9387a7264ba74b0142d681d5f32375b7281a744cbba"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "c35c036e6693b9468aff0761e7e6067b81a92a614275feefa6bf4e388c7340bd"
+    }
+  ]
+}

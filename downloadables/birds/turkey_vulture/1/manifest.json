@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "turkey_vulture",
+  "name": "Turkey Vulture",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1022,
+      "sha256": "d3672247f6eae147d7859afd3a7ded349ae60fb384a9c6075cb91d92aa6556f1"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "2a5d6948577cb18bb5689468f2470710aff5e6f5bd68bfffff6c66806df3d2ec"
+    }
+  ]
+}

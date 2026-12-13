@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "bobolink",
+  "name": "Bobolink",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1043,
+      "sha256": "7191db809d71997a7da40d3f1f3352a821a856b813e40d5e7d684b8c92aff327"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "955667ead1dbed53ec9e0acb1fa4d95297ea4d5092fe8a88b2969ab9c01513aa"
+    }
+  ]
+}

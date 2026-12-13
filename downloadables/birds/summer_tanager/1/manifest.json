@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "summer_tanager",
+  "name": "Summer Tanager",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1022,
+      "sha256": "9f0e9aee51ad223a5d30bbe14f2b4c276e801b01f82470e43c5c250141252675"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "73130d36d71970c79e3558ad7253885c628ec4d857a9d0aacf4ff0329d24f27f"
+    }
+  ]
+}

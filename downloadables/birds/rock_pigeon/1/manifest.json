@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "rock_pigeon",
+  "name": "Rock Pigeon",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1063,
+      "sha256": "9a7ebabca5fbbedfa008bbdb8c3c953ac9c42b7477ca5e52aa9eb030892909ca"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "60ffebc355e119b91c8a5b1cd66074edd916da1cfc09b0886b1bc87f833cb581"
+    }
+  ]
+}

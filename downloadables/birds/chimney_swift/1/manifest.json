@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "chimney_swift",
+  "name": "Chimney Swift",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1074,
+      "sha256": "2a64cbb465ca01ea6cf74dfdc5cb3adf159cbb514940332adda3812101e7e937"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "19f8c1efd63129a129125c49dff9ecb4e4cfc665659f8091f05e5a192a5399ba"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "eastern_wood_pewee",
+  "name": "Eastern Wood-Pewee",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 986,
+      "sha256": "8fac14e245bd5e243aeb6a55508cab82cff7423b6fc646351d181c8ab70681b4"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "ecde8538aa212bdefa67902b68d8f166081a4b62d74e1ad54eb2bcf385f24b4d"
+    }
+  ]
+}

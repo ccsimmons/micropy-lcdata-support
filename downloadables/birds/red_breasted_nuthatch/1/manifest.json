@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "red_breasted_nuthatch",
+  "name": "Red-breasted Nuthatch",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1050,
+      "sha256": "6890f4dd6f6841d376b0e75bd863446ed3190e1060e6d52f21eb283113712140"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "998fdd17dd4cc8b5718cc5b010481fe9a88ec2c8c446f52e32f328146f7bc787"
+    }
+  ]
+}

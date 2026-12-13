@@ -1,8 +1,15 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "category": "modules",
   "items": [
+    {
+      "id": "birds",
+      "name": "Birds",
+      "version": 1,
+      "manifest": "modules/birds/1/manifest.json",
+      "sha256": "4b20716038ac6384e9eff3d4f58174812e41375153e38c04e4151ba7197232d3"
+    },
     {
       "id": "character",
       "name": "Character",

@@ -304,3 +304,26 @@ Game/Pac-Man packages are tracked, while credentials, settings and build outputs
 remain excluded. All artwork moves are byte-identical. Both target builds and
 169 host tests passed before publication. No device deployment or hardware
 validation was performed. Earlier pending-publication entries are historical.
+
+## Birds completed locally — 2026-12-13
+
+Added optional Birds v1 plus 100 separately installable/removable bird packages
+under downloadables/birds/. Each has an 80×80 real photograph, requested facts,
+Wikipedia revision reference and individual Commons author/license/modification
+credits. All crops and sample cards inspected. Full collection: 1,452,867 package
+bytes plus 25,525-byte catalog and filesystem overhead. Existing character/game
+packages and artwork are unchanged.
+
+Core 0.4.0 uses generic binary resources, module-defined select/number controls,
+100-item data catalogs (module/theme limits stay 16), 256-record registry,
+serialized exact 1–99 random uninstalled downloads and Remove All that preserves
+protected items. Birds supports single/cycle display at 1–3600 seconds per bird,
+with persistent display settings, a browser-remembered random count and durable
+removal. Footer credits are visible on the module page and LCD. No bird-specific
+core downloader or HTTP route; no automatic reseeding or added initial packages.
+
+Actual app: 186 tests, syntax, real 100-package fixture installation/rendering,
+and both builds pass (56 Pico / 55 XIAO files). Five bird tests cover every card,
+layout/credit presence, timing, empty/removal and invalid settings. Preserved
+concurrent HAL defaults, protected-starter builds, USB deployment and logging/
+recovery work. Publication is authorized; no hardware validation performed.

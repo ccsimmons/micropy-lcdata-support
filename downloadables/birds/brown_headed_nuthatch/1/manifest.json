@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "brown_headed_nuthatch",
+  "name": "Brown-headed Nuthatch",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 977,
+      "sha256": "bdd250b1ac73dc07f31b8ee8a92ebd77c2ed9bfa83c99ec696d749e7f0ffa0ac"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "5b6eca9e0d0df35c5f3e1f2593484dfbdd3fb245f722bfe458e047ff2af62848"
+    }
+  ]
+}

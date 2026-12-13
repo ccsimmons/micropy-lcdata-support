@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "northern_parula",
+  "name": "Northern Parula",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1059,
+      "sha256": "fe7d12b44cc2060ccf6b3c146787b550bb0eadbf2b2c582ad45200993d28c2f6"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "0db3794764fee890fd0bd707dff24a2d5b616d74b9bfc47d2f8294ffdeb900a2"
+    }
+  ]
+}

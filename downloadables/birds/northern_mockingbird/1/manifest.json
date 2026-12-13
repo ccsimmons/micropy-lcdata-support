@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "northern_mockingbird",
+  "name": "Northern Mockingbird",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1007,
+      "sha256": "0d9af6dd94294626b3668eaea0079e3a8c62bd3fffef1a2c9f6d2b2ab30e6a73"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "248454c61d21bdd4fa28efbb86a45b02a4a0007fcdd740b8ba9c4a9b14e08632"
+    }
+  ]
+}

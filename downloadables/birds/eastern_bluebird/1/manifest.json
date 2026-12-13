@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "eastern_bluebird",
+  "name": "Eastern Bluebird",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1013,
+      "sha256": "5f2b0bd94bc21f7b1a1e554cf04113fcd4203347fb15c75db1cf02f4468d63aa"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "c00b3a4063b76c91e128f9135eae62c98ef171a5c5b0e184f5eacf35441f2862"
+    }
+  ]
+}

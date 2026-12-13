@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "carolina_chickadee",
+  "name": "Carolina Chickadee",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1011,
+      "sha256": "05cedd41e72bc21c1213e016b68aa5689616c7b87daa30ed077ba567827a809c"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "5b4a9865cde574baa815d48b29c57b9aa8350c8f57bbcb57d2c952f20d3fc48e"
+    }
+  ]
+}

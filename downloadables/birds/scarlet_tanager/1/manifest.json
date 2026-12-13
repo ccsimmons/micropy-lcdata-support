@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "scarlet_tanager",
+  "name": "Scarlet Tanager",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 999,
+      "sha256": "bdbe78b7a281e41e9d9db6b6124fc8a4aa8e7b65d98b4349033df9c32a11f98b"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "6a1ced02613d6aabce89696ff635e41cae6b4c034fc0394f7c98de4c2b7d882e"
+    }
+  ]
+}

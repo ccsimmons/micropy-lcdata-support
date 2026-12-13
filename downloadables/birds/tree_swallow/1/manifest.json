@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "tree_swallow",
+  "name": "Tree Swallow",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 989,
+      "sha256": "8a613a919cbc8ccb0311eab4ee0067e16125ce9fb33c3d8c1da2c0f7629c94e3"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "b6c1b9488b06af33c21be0cb25883f1f4fa78a3df42eaa7bd292c2444bc19e92"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "spotted_towhee",
+  "name": "Spotted Towhee",
+  "habitat": "Scrub and woods",
+  "food": "Seeds and insects",
+  "nesting": "Ground",
+  "conservation": "Low Concern",
+  "conservation_system": "IUCN global status",
+  "image": {
+    "path": "photo.rgb565",
+    "width": 80,
+    "height": 80,
+    "encoding": "rgb565_be"
+  },
+  "credits": {
+    "author": "Becky Matsubara from El Sobrante, California",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spotted_Towhee_(32684403303).jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Spotted_Towhee_%2832684403303%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "modifications": "Cropped to a square and resized to 80x80; converted to RGB565; photograph unretouched."
+  },
+  "facts_source": "https://en.wikipedia.org/w/index.php?oldid=1385926271",
+  "source_checked": "2026-12-13"
+}

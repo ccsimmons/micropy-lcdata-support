@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "field_sparrow",
+  "name": "Field Sparrow",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1020,
+      "sha256": "c9935db5df9fd05c673141d465dd21fffd065c9fbbb07be4c5c9f083256a6fcc"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "92285780e9dc2e946903a1737b4c79ca71119611bdbde845723c63f03f8610a9"
+    }
+  ]
+}

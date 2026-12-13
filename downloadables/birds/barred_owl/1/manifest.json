@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "barred_owl",
+  "name": "Barred Owl",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 987,
+      "sha256": "95c53b8b90c0dc1e8b14247cb1d898a7f8cada1ec2753540d5c567ce77b76625"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "838bdd7a510d3df024b3de08d0f6121c79d8b527aa550fd2b44cee109d8638a6"
+    }
+  ]
+}

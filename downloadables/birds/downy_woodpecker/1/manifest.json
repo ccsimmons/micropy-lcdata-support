@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "downy_woodpecker",
+  "name": "Downy Woodpecker",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 968,
+      "sha256": "6e172686abc46f3275e5bed761fb5ae1fafa9aac26392e407dcc6e37c2d02893"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "47f6866771ff3be06fbd7a63fceb33532b9c0c6c666dbe0b16b01453eaebd752"
+    }
+  ]
+}

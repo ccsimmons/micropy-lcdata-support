@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "pine_warbler",
+  "name": "Pine Warbler",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 973,
+      "sha256": "a02d65f6fc0913ecae85bdc70d04f8dd70120d338e5418109797004608ed1c68"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "a4a67903a0586c174aed1e927d112d2ad0f1ff047b626e615c87dcd330d381fc"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "brown_creeper",
+  "name": "Brown Creeper",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1087,
+      "sha256": "375cc92d10d3a17476f445103b1c7d91619eec8c1368679afa84dc9bd19e2c29"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "3228ba4844a64bcdcbbebdb22259aa00d9db702c2207b1c145ee9259339a6e3d"
+    }
+  ]
+}

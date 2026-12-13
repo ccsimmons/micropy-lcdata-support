@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "baltimore_oriole",
+  "name": "Baltimore Oriole",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 991,
+      "sha256": "75c719612fa2e42952a1f9873f8739992009dc9902ac525baf4566ffc0d1b3f5"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "37cdfbe7a43b6961270d4e7f08450aebfa122693bf0ee13d9bd23ab476cc3bcd"
+    }
+  ]
+}

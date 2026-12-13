@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "black_billed_cuckoo",
+  "name": "Black-billed Cuckoo",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1009,
+      "sha256": "03194fe5fb538415a985403e15647710b3247dd95d3d58f474ef2c4083c73f37"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "39dbfb5255e206f538c2de5267838f84fbbe3a55cd45c5124377ba5a969f26f9"
+    }
+  ]
+}

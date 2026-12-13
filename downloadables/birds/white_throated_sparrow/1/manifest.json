@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "white_throated_sparrow",
+  "name": "White-throated Sparrow",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 996,
+      "sha256": "ee79499d67fda3fe0c51581cdb90a919a984e6b2623cf9bc8d51b271ee55a235"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "8694e6d89a05bca49272d6f6b0319676f31acaee8c992c3bcdec5e2c3b1d30ee"
+    }
+  ]
+}

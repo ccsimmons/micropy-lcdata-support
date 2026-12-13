@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "palm_warbler",
+  "name": "Palm Warbler",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 962,
+      "sha256": "b847e51d1fe045a51ff07f346eee6c7d0901d79fa994be98c20688977e4c5f85"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "af5a17d1b038e5433244fdda2f8e362375b55bd90d260265aaf04261ccb627e9"
+    }
+  ]
+}

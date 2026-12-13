@@ -5,6 +5,10 @@ CATEGORIES=('modules','themes')
 MAX_FILE=65536
 MAX_PACKAGE=262144
 MAX_ITEMS=16
+MAX_LIBRARY_ITEMS=100
+MAX_CATALOG_BYTES=32768
+MAX_REGISTRY_ITEMS=256
+MAX_REGISTRY_BYTES=65536
 
 
 def require(condition, message):
@@ -35,7 +39,7 @@ def validate_catalog(data, category):
     require(package_category(category), 'Unknown category')
     require(isinstance(data,dict) and set(data)=={'schema','revision','category','items'}, 'Invalid content catalog')
     require(type(data['schema']) is int and data['schema']==1 and data['category']==category and integer(data['revision'],1,65535), 'Unsupported content catalog')
-    require(isinstance(data['items'],list) and len(data['items'])<=MAX_ITEMS, 'Catalog too large')
+    require(isinstance(data['items'],list) and len(data['items'])<=(MAX_ITEMS if category in CATEGORIES else MAX_LIBRARY_ITEMS), 'Catalog too large')
     seen=set()
     for item in data['items']:
         require(isinstance(item,dict) and set(item)=={'id','name','version','manifest','sha256'}, 'Invalid catalog item')

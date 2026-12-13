@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "blue_grosbeak",
+  "name": "Blue Grosbeak",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 981,
+      "sha256": "9079603574157e8ee46987eeef676a8657d761eed3474b937843e45cc988ba32"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "2d5d6122cf3f0808cdf3c3d49180fafe3db170d7eec475d675b893552ad1b418"
+    }
+  ]
+}

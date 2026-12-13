@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "rock_pigeon",
+  "name": "Rock Pigeon",
+  "habitat": "Towns and cliffs",
+  "food": "Seeds",
+  "nesting": "Ledge",
+  "conservation": "Low Concern",
+  "conservation_system": "IUCN global status",
+  "image": {
+    "path": "photo.rgb565",
+    "width": 80,
+    "height": 80,
+    "encoding": "rgb565_be"
+  },
+  "credits": {
+    "author": "william_stephens",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Columba_livia_(Rock_Dove,_wild),_Duncansby_Head,_Caithness,_Scotland_1.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/1/10/Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "modifications": "Cropped to a square and resized to 80x80; converted to RGB565; photograph unretouched."
+  },
+  "facts_source": "https://en.wikipedia.org/w/index.php?oldid=1390367642",
+  "source_checked": "2026-12-13"
+}

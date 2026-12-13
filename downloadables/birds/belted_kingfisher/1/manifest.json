@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "belted_kingfisher",
+  "name": "Belted Kingfisher",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 977,
+      "sha256": "6dff9c1cbb86525415d530f9e206ae1155c9df4fb6e311bb55257499fb532651"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "efa88ed2c3157dd56bd0b6cb967638742a74bbe89374fb38ab5bca8c329987bf"
+    }
+  ]
+}

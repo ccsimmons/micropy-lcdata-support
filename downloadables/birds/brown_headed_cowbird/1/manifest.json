@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "brown_headed_cowbird",
+  "name": "Brown-headed Cowbird",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1028,
+      "sha256": "e73ed43ac3aa91d22f936b7ae4d21f1293868624059c7cadf06e4647a832054e"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "78a3a5fa1daea19b86b6a383a70e5233548a935df7a8d33ea47d53fc0fe16de8"
+    }
+  ]
+}

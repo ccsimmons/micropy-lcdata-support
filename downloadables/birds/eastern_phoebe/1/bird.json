@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "eastern_phoebe",
+  "name": "Eastern Phoebe",
+  "habitat": "Open woodlands",
+  "food": "Flying insects",
+  "nesting": "Ledge",
+  "conservation": "Low Concern",
+  "conservation_system": "IUCN global status",
+  "image": {
+    "path": "photo.rgb565",
+    "width": 80,
+    "height": 80,
+    "encoding": "rgb565_be"
+  },
+  "credits": {
+    "author": "John Benson",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sayornis_phoebe_-Owen_Conservation_Park,_Madison,_Wisconsin,_USA-8.jpg",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Sayornis_phoebe_-Owen_Conservation_Park%2C_Madison%2C_Wisconsin%2C_USA-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "modifications": "Cropped to a square and resized to 80x80; converted to RGB565; photograph unretouched."
+  },
+  "facts_source": "https://en.wikipedia.org/w/index.php?oldid=1380780393",
+  "source_checked": "2026-12-13"
+}

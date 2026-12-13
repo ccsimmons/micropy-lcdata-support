@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "red_bellied_woodpecker",
+  "name": "Red-bellied Woodpecker",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1005,
+      "sha256": "4dfd56137903452abd7cf4ecc1f43bf5271f39e140c722fce7bb63522afa8ac1"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "d0510bd56c43d0c6e0c31b5da261a840b4b74f881a71709bb259252fffa01ec1"
+    }
+  ]
+}

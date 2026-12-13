@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "eastern_meadowlark",
+  "name": "Eastern Meadowlark",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1060,
+      "sha256": "e789e4048c876b5baf718fabc47f0b5c62170c508b191012e8055825147edfb6"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "075574604fe89f46fcdd89a76acc26cac00d617e6cbbe24822b68d55c75d4f7f"
+    }
+  ]
+}

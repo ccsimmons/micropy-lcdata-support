@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "prothonotary_warbler",
+  "name": "Prothonotary Warbler",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1003,
+      "sha256": "08d0f5d9965d79d715d0700558c07d1644cc415b65302d6a0f122faaeeef390e"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "fc1728d371a7e8edf56c4aa724709731572d00eb38d190b95f22c39d43b7e910"
+    }
+  ]
+}

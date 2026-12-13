@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "ruby_throated_hummingbird",
+  "name": "Ruby-throated Hummingbird",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1016,
+      "sha256": "9c19bd0593dbf373fed8795ae721812b6c75e2dd2b4075bc68f5918e08120a5a"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "e7f94e48b5dd6442ce9574256dcd2a3edac8caebb088c74f21d99fc570fb11ee"
+    }
+  ]
+}

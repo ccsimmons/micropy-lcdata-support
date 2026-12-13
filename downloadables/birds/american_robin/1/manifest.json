@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "american_robin",
+  "name": "American Robin",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 977,
+      "sha256": "530e28b3949abe9747e5fe44db530bc37535e83d495fe12e4de4e866e9917340"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "5af98f7ee5d8bbf11a4d7099ab9c935e8b61f39aec1acaacbeaccd15893580af"
+    }
+  ]
+}

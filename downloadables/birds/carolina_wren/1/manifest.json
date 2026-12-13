@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "carolina_wren",
+  "name": "Carolina Wren",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 960,
+      "sha256": "e5a80fe5665018e0349d67ee0f370bd19027a8b73c6f89a5e3b1ca926845c8de"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "7c8c0fa1e2aef6ea95afcc8d21b10ff1b065608b6061b37fb6f5f8fdf24612ba"
+    }
+  ]
+}

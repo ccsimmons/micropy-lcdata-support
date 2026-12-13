@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "purple_finch",
+  "name": "Purple Finch",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 953,
+      "sha256": "fd07bd230f1cfbd25a3a0462b8e851b9a0528a98ac8bc66e4bf4829a96229ee4"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "61c1cefa6b01517f4a32383a5290f17a66521e351f7952a489b5df897a5492a1"
+    }
+  ]
+}

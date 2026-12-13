@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "northern_flicker",
+  "name": "Northern Flicker",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1056,
+      "sha256": "46a8eac3a25783956019853bd337851bf45530a4f8b12c0b86691d4848f3ea78"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "8b48570678bebaf95dd74a21853815518ed8debdd42785ba5f2a78da4408d324"
+    }
+  ]
+}

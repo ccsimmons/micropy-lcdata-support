@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "eastern_screech_owl",
+  "name": "Eastern Screech-Owl",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 978,
+      "sha256": "0c5d8c568c219f49917bd322cfac48b317da4ab17c7833d19f1005308ed3b31d"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "c3652c45bb6ee5d00055f8ab5c31a72420271524529009909a89f9efc99093d4"
+    }
+  ]
+}

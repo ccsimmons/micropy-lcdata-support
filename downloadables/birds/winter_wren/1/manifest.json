@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "winter_wren",
+  "name": "Winter Wren",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 991,
+      "sha256": "3b1218c326dcd0a4de784309364072681d1cff2aad5badc904f68ce2da40edd9"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "8eede1c20397a4ea2d9b26bb5dcd0d0e02ea6bd5ddcb35e0edd636cbf44dcb25"
+    }
+  ]
+}

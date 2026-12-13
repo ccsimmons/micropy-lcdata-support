@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "song_sparrow",
+  "name": "Song Sparrow",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1018,
+      "sha256": "8f59ee5ae341bbb34f782cfd34e2ecd4c2eca5fd80ddaf00b8a9d6384be52a9e"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "afd08e02f7d9785dcab007e4f6474a30627f93f664859da02e7d69ffb81f0379"
+    }
+  ]
+}

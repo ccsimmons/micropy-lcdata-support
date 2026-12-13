@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "indigo_bunting",
+  "name": "Indigo Bunting",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 997,
+      "sha256": "770bd5bc67bdbc66771ec3e85b64decf2752a0d0538ea41bd6667eb540c61827"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "2ab957f9a6eb9b7eecb9581377fd32999a14f72ac83b1aafc38914a15249ab00"
+    }
+  ]
+}

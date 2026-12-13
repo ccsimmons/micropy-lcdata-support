@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "red_tailed_hawk",
+  "name": "Red-tailed Hawk",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1012,
+      "sha256": "3c68b5d6d4b584378d835b142920119e3a2acd04e8e36fe19460edd0ec7559e1"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "5ab46a2acf994ef768a7541f826255a7b92f4003dc986cf9410bf421b42a5fef"
+    }
+  ]
+}

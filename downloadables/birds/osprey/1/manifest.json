@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "osprey",
+  "name": "Osprey",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 997,
+      "sha256": "f88d1d131ddb53d49c696a35b46c016b265f093b61bde068f5e460f89ca76d6a"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "fc13e6bf4b89dd9293ca1d958ddaafadccc1e589b79d6e57dd63888c8f4067a8"
+    }
+  ]
+}

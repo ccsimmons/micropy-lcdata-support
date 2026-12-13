@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "hooded_warbler",
+  "name": "Hooded Warbler",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 951,
+      "sha256": "f71059678f3dbef2702103bd74514aeae9c5c56a31ee80866c9aee7a46fb1c56"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "14d5649cd141d09b29bc1408cab31a0cd711cb336bd99508ca3ca200a5263573"
+    }
+  ]
+}

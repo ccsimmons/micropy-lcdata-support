@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "red_winged_blackbird",
+  "name": "Red-winged Blackbird",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1003,
+      "sha256": "3159915902968e4081e0e7b6e9b6ba083152ea79f40f508f294ab2e65bdcb6d2"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "f8cb2b8b5ab38296bed454fd79232c8a7a4ba3ae9ec3da0cc910a63ed4bd6026"
+    }
+  ]
+}

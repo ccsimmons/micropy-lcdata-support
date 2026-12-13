@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "mourning_dove",
+  "name": "Mourning Dove",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 985,
+      "sha256": "97db2086f48cffcc17e581c412233ab7fda8c8d748130f99897f1c342b0ab064"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "846ef08c2be7539c7e9fa1d4446ad7db15d1b9c17de088c52d376b8830771910"
+    }
+  ]
+}

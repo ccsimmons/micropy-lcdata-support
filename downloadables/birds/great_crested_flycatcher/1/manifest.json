@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "great_crested_flycatcher",
+  "name": "Great Crested Flycatcher",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 990,
+      "sha256": "8802bc6864016f499af1a1b0acaa8a934275e6d882565bbca1243f7313f25532"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "baf5ca794064fe9f8d578a1d97fc6820274a31af4af94bde7c039710d2b4e684"
+    }
+  ]
+}

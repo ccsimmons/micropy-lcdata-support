@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "pileated_woodpecker",
+  "name": "Pileated Woodpecker",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1018,
+      "sha256": "31aeb0bf8547b628ec1cec47f134c8e58a92fca66b3da64e41bd108e44542409"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "a8e947d18a2e4a19517bec26d4d7b295ee3b4f4fec0fcbd6bae31a7b7a1aa897"
+    }
+  ]
+}

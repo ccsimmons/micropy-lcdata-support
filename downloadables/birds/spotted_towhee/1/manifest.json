@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "spotted_towhee",
+  "name": "Spotted Towhee",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1017,
+      "sha256": "e73dc91232451aa3531e9cc01be97ebf1ef3e0c8460833e075014ec9c2253482"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "c6116bab06f9681853d1afd299c58476aade817277b2f8d9fac74f57b7fb517f"
+    }
+  ]
+}

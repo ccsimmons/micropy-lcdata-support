@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "yellow_warbler",
+  "name": "Yellow Warbler",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 967,
+      "sha256": "18a573dc031d3702119e811246001d21a2bb79900750ffab950238d31f383e95"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "49c9fb48cabd4832630d5c8dbbb33e438c6df0b03a40b15a69c046b5b4e46d1d"
+    }
+  ]
+}

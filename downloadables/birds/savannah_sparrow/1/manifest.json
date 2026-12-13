@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "savannah_sparrow",
+  "name": "Savannah Sparrow",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 984,
+      "sha256": "24aa9e81918a9d6cd56ec52c940f1fe107086a504a07d35f335cf88d48be34f3"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "103ec0a04411343b89fdfe5754b7f1036d62d3096a913b9c0cbbacfe394d6d41"
+    }
+  ]
+}

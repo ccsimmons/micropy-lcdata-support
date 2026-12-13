@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "great_horned_owl",
+  "name": "Great Horned Owl",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 965,
+      "sha256": "e81d68c12c6f5920ef3ada9f5d6a520c58bad6d7a701156784c27ed2176c36e1"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "e63ff9bbb072a144db9042486126e49fb90ba1fc48ef8d17f0fc74c067c6d922"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "blue_jay",
+  "name": "Blue Jay",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 958,
+      "sha256": "c22095d14778810b1145cac96d55abcb53356c0b1b1287eb03b12203b08f3194"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "aa39c3e5268eceaae3f7d071325e2918b6c20a9d0ab8e40de429d5d743d0c111"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "killdeer",
+  "name": "Killdeer",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 981,
+      "sha256": "24f1c392b7e41a45c1835b58eec1d4fdf6a74cd35005587408659bad8b5e609a"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "cf07d4bd88948946e4d2c25647f5daa5bdb2ea258389ad7ebdaa05515e8d55ca"
+    }
+  ]
+}

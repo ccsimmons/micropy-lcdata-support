@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "house_wren",
+  "name": "House Wren",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1003,
+      "sha256": "3520f5cfa33a1a8536f20059172e992c6719c7d1967b7cdeecc1c53dd590b199"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "13c6ea71d263b75b6c1ed3c6c00883abc89709f20c0fdd14dca2e8df0d2af3c5"
+    }
+  ]
+}

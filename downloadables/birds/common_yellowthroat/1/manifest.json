@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "common_yellowthroat",
+  "name": "Common Yellowthroat",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1008,
+      "sha256": "870308e497a495583595056dcbc81736ec33f1c8d5c44614269eb180ed19fbdf"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "65c7fff0ab901d93daca9ba2093d8b692c73c4c833ea2534e424bb8bdd40a88a"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "black_vulture",
+  "name": "Black Vulture",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1036,
+      "sha256": "d8aa791ba5b3455fa63740d257a461fe2fac5422957b3c1b1c46dfc861efcfff"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "af764e7bd6516ebbd15db2a8e8e9173e96894364da6a6d46411665bb91a31903"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "northern_cardinal",
+  "name": "Northern Cardinal",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1021,
+      "sha256": "dd46dff60f6b06d90482f5593c170de09573e86c411cd8b27189ace179f31455"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "379d102d156ffa76faa48ddf4cc3f9d73468adac7ad003ca094376aa48116b84"
+    }
+  ]
+}

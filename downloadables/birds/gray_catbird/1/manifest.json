@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "gray_catbird",
+  "name": "Gray Catbird",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 969,
+      "sha256": "21b8901578b8a6ac281a02918586b1d3f16d13c42302abf434e3797948c9a570"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "f7a3440f6b5eff9f711dccb239e7035b6813e4dfe3365e8c21b210fd60a0e5e0"
+    }
+  ]
+}

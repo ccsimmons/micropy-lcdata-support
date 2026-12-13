@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "yellow_rumped_warbler",
+  "name": "Yellow-rumped Warbler",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1047,
+      "sha256": "702e628833065ef4d007a9b5b06c4b3e187efba50f7d9650468a0ec27afec6e2"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "d527735a47a93881ec5df05c9bf79cdb250eadd21b69106d22f2d5e303e59e54"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "bald_eagle",
+  "name": "Bald Eagle",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 987,
+      "sha256": "c981daac8d53e6fa859503b1dc69a8091ecc9342ffe954fa7e8bb5c0ce231580"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "95cb7c92d782d282bf256239e9a30111eb935bf74bdbdf2a1b2929a2eee89f1a"
+    }
+  ]
+}

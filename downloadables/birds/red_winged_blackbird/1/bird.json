@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "red_winged_blackbird",
+  "name": "Red-winged Blackbird",
+  "habitat": "Marshes",
+  "food": "Seeds and insects",
+  "nesting": "Reeds or shrubs",
+  "conservation": "Low Concern",
+  "conservation_system": "IUCN global status",
+  "image": {
+    "path": "photo.rgb565",
+    "width": 80,
+    "height": 80,
+    "encoding": "rgb565_be"
+  },
+  "credits": {
+    "author": "Chuck Homler, Focus On Wildlife",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red-Winged_Blackbird.png",
+    "original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Red-Winged_Blackbird.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "modifications": "Cropped to a square and resized to 80x80; converted to RGB565; photograph unretouched."
+  },
+  "facts_source": "https://en.wikipedia.org/w/index.php?oldid=1388372597",
+  "source_checked": "2026-12-13"
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "eurasian_collared_dove",
+  "name": "Eurasian Collared-Dove",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1035,
+      "sha256": "6687ef5df71d8d878c2de112402c482f781fda6d25522931fc66dbdbb25f38f2"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "e43ed1124291f188d438b2a43fbb6c2fa8d7b5c21bf9b7a343db9e2aa97cbc47"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "american_kestrel",
+  "name": "American Kestrel",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1027,
+      "sha256": "d2aae68a274248fb2a6e2f14dd02d671a5e6ce2311103d226dacb7347fd5fdb9"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "ce6b6f1daa0800fd2e886f5c5ac9952440efbf5e08df609ba0dd7c9b3aa8fce3"
+    }
+  ]
+}

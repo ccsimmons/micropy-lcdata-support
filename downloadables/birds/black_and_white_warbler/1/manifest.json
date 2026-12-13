@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "category": "birds",
+  "id": "black_and_white_warbler",
+  "name": "Black-and-white Warbler",
+  "description": "Photo and concise bird facts, with source and image attribution.",
+  "author": "LCData contributors",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.4.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "bird.json",
+  "files": [
+    {
+      "path": "bird.json",
+      "bytes": 1035,
+      "sha256": "7a6ca9bdbf3b0cc67b68f8c2160e194325e5cd89519a4958aa5bbaec83c00d19"
+    },
+    {
+      "path": "photo.rgb565",
+      "bytes": 12800,
+      "sha256": "de590e646f6b30678aef9f83fcbf92dbaf8db08927f741cc72e76c47cdb8b09e"
+    }
+  ]
+}

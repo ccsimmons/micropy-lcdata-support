@@ -1,0 +1,707 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "category": "birds",
+  "items": [
+    {
+      "id": "american_goldfinch",
+      "name": "American Goldfinch",
+      "version": 1,
+      "manifest": "downloadables/birds/american_goldfinch/1/manifest.json",
+      "sha256": "9476e8be7c0ba38a17e211b357c3ce4b17f5c15adedb86164445175c018f5c81"
+    },
+    {
+      "id": "american_kestrel",
+      "name": "American Kestrel",
+      "version": 1,
+      "manifest": "downloadables/birds/american_kestrel/1/manifest.json",
+      "sha256": "b83a397fe9a1f604ca9add7ce5d03e0d4c574084b4652d74bd9f31f6988883b1"
+    },
+    {
+      "id": "american_redstart",
+      "name": "American Redstart",
+      "version": 1,
+      "manifest": "downloadables/birds/american_redstart/1/manifest.json",
+      "sha256": "c8e4ebadf07792cbdcb2ee2f6c5f1e46320c416b21d0cc1f1cb061b8dda570dd"
+    },
+    {
+      "id": "american_robin",
+      "name": "American Robin",
+      "version": 1,
+      "manifest": "downloadables/birds/american_robin/1/manifest.json",
+      "sha256": "26b7ba38cdfa0dc95fe82f47f132d028a1f3969bfce681c002423ce818be7b91"
+    },
+    {
+      "id": "bald_eagle",
+      "name": "Bald Eagle",
+      "version": 1,
+      "manifest": "downloadables/birds/bald_eagle/1/manifest.json",
+      "sha256": "0123aeb6ca9801cf0e38c59ed28f3f5bf3b361685c04f3a97ed03d60a3b760c6"
+    },
+    {
+      "id": "baltimore_oriole",
+      "name": "Baltimore Oriole",
+      "version": 1,
+      "manifest": "downloadables/birds/baltimore_oriole/1/manifest.json",
+      "sha256": "0223e194cc68656e621c772c696059f87a5186db9a4f51ac928b9da1d877a8b8"
+    },
+    {
+      "id": "barn_swallow",
+      "name": "Barn Swallow",
+      "version": 1,
+      "manifest": "downloadables/birds/barn_swallow/1/manifest.json",
+      "sha256": "b442329185115538578a46413996a14151df0aa18b6e402aa732d9cfc8c50f5c"
+    },
+    {
+      "id": "barred_owl",
+      "name": "Barred Owl",
+      "version": 1,
+      "manifest": "downloadables/birds/barred_owl/1/manifest.json",
+      "sha256": "1cf8131951c6f37dda9ffa5729c425a3d5a0291b1d4154ce8f903d5543e6d889"
+    },
+    {
+      "id": "belted_kingfisher",
+      "name": "Belted Kingfisher",
+      "version": 1,
+      "manifest": "downloadables/birds/belted_kingfisher/1/manifest.json",
+      "sha256": "faa139c53bc794c44142960a6d47a5f50fa6f69a54c79d78599acfa769f04e9e"
+    },
+    {
+      "id": "bewick_s_wren",
+      "name": "Bewick's Wren",
+      "version": 1,
+      "manifest": "downloadables/birds/bewick_s_wren/1/manifest.json",
+      "sha256": "dda58576a5590b67b2da1c3b8d3b00aa77462a6d075e38798d6b5acd620253e0"
+    },
+    {
+      "id": "black_and_white_warbler",
+      "name": "Black-and-white Warbler",
+      "version": 1,
+      "manifest": "downloadables/birds/black_and_white_warbler/1/manifest.json",
+      "sha256": "e9af0de3cde502b0590f4fe5054ebaa1e8fb14760fcf1e94ba3b0d90b95a55d4"
+    },
+    {
+      "id": "black_billed_cuckoo",
+      "name": "Black-billed Cuckoo",
+      "version": 1,
+      "manifest": "downloadables/birds/black_billed_cuckoo/1/manifest.json",
+      "sha256": "e09f38d8eea365142c2c55a69d40bb08081439ac48f105de398bdad840600685"
+    },
+    {
+      "id": "black_vulture",
+      "name": "Black Vulture",
+      "version": 1,
+      "manifest": "downloadables/birds/black_vulture/1/manifest.json",
+      "sha256": "fa0c81680a823e107564eb406c51cb43a7f1ca994dd924568db5eedd1fe69c00"
+    },
+    {
+      "id": "blue_grosbeak",
+      "name": "Blue Grosbeak",
+      "version": 1,
+      "manifest": "downloadables/birds/blue_grosbeak/1/manifest.json",
+      "sha256": "fb354faa0bd9bd55fa5fea21c225afd952f23e80f110a23a116f60f40dc85c20"
+    },
+    {
+      "id": "blue_headed_vireo",
+      "name": "Blue-headed Vireo",
+      "version": 1,
+      "manifest": "downloadables/birds/blue_headed_vireo/1/manifest.json",
+      "sha256": "d55bbb7e01e3c7851e9593e63f41a7f48d00b55b370efd884c610a0dd5fc939a"
+    },
+    {
+      "id": "blue_jay",
+      "name": "Blue Jay",
+      "version": 1,
+      "manifest": "downloadables/birds/blue_jay/1/manifest.json",
+      "sha256": "194e904d3347bcf9a1379b1d36ba99bc210738f3a6b5b56961c444c03378f576"
+    },
+    {
+      "id": "bobolink",
+      "name": "Bobolink",
+      "version": 1,
+      "manifest": "downloadables/birds/bobolink/1/manifest.json",
+      "sha256": "07e51da4a1a6eb68e286def96a758713cfa09409f6b440337d914396dbb0e076"
+    },
+    {
+      "id": "brown_creeper",
+      "name": "Brown Creeper",
+      "version": 1,
+      "manifest": "downloadables/birds/brown_creeper/1/manifest.json",
+      "sha256": "f295d13db702b430fe0e53f04215f8073e8358ebd965f958ab14f334807a9a1f"
+    },
+    {
+      "id": "brown_headed_cowbird",
+      "name": "Brown-headed Cowbird",
+      "version": 1,
+      "manifest": "downloadables/birds/brown_headed_cowbird/1/manifest.json",
+      "sha256": "d5a5c9783d91d9d18a078a9d2fee8feb8303afde0fc91b668d5b53c9caea912c"
+    },
+    {
+      "id": "brown_headed_nuthatch",
+      "name": "Brown-headed Nuthatch",
+      "version": 1,
+      "manifest": "downloadables/birds/brown_headed_nuthatch/1/manifest.json",
+      "sha256": "caaefef514adff2f3c52624028a25e829639c458ad94f654ae1b41f1da8cc22f"
+    },
+    {
+      "id": "brown_thrasher",
+      "name": "Brown Thrasher",
+      "version": 1,
+      "manifest": "downloadables/birds/brown_thrasher/1/manifest.json",
+      "sha256": "c8ea668fce5721fc8036bba48369e509c298d4d67937250690257e5a4c52b550"
+    },
+    {
+      "id": "carolina_chickadee",
+      "name": "Carolina Chickadee",
+      "version": 1,
+      "manifest": "downloadables/birds/carolina_chickadee/1/manifest.json",
+      "sha256": "f27c3ba793705d842826c1efa6d5deb1d1da1e33e8bf79a7e23e375ad482a4d6"
+    },
+    {
+      "id": "carolina_wren",
+      "name": "Carolina Wren",
+      "version": 1,
+      "manifest": "downloadables/birds/carolina_wren/1/manifest.json",
+      "sha256": "ba05d006f8fd463a9e0f9c2ed29490f04ea47d138758deb7414645e02da22cb9"
+    },
+    {
+      "id": "cedar_waxwing",
+      "name": "Cedar Waxwing",
+      "version": 1,
+      "manifest": "downloadables/birds/cedar_waxwing/1/manifest.json",
+      "sha256": "bcd6bc7dc78f11af639eb8dbd11ec882c0a94a689fb1f4a8929007e4256e667f"
+    },
+    {
+      "id": "chimney_swift",
+      "name": "Chimney Swift",
+      "version": 1,
+      "manifest": "downloadables/birds/chimney_swift/1/manifest.json",
+      "sha256": "02c03b00e0b79d4c00c3e47abed256f38c81698fef190e4ece0fe4dd0343073c"
+    },
+    {
+      "id": "chipping_sparrow",
+      "name": "Chipping Sparrow",
+      "version": 1,
+      "manifest": "downloadables/birds/chipping_sparrow/1/manifest.json",
+      "sha256": "6f92796154768a3f205070a7c27017709e119a60e70b7838a1ef9e7762a716b1"
+    },
+    {
+      "id": "common_grackle",
+      "name": "Common Grackle",
+      "version": 1,
+      "manifest": "downloadables/birds/common_grackle/1/manifest.json",
+      "sha256": "43080226eb49a9fda0f027e1adf8c7dd8fcc6123ea23367db8e51332554def06"
+    },
+    {
+      "id": "common_yellowthroat",
+      "name": "Common Yellowthroat",
+      "version": 1,
+      "manifest": "downloadables/birds/common_yellowthroat/1/manifest.json",
+      "sha256": "7dd267e9a4ec902dedd93d47f63e863026fc3764768a659de8526887ada6579d"
+    },
+    {
+      "id": "cooper_s_hawk",
+      "name": "Cooper's Hawk",
+      "version": 1,
+      "manifest": "downloadables/birds/cooper_s_hawk/1/manifest.json",
+      "sha256": "b71f81541691eca596689ddc4a243def8c5220774b1dfe852a8301bc62382882"
+    },
+    {
+      "id": "dark_eyed_junco",
+      "name": "Dark-eyed Junco",
+      "version": 1,
+      "manifest": "downloadables/birds/dark_eyed_junco/1/manifest.json",
+      "sha256": "633e46decf479e0f72929c64f6da102077376d8216de96315366a51ea04dc962"
+    },
+    {
+      "id": "downy_woodpecker",
+      "name": "Downy Woodpecker",
+      "version": 1,
+      "manifest": "downloadables/birds/downy_woodpecker/1/manifest.json",
+      "sha256": "8fdc261b0839e943add49bbf598b2055bcd7447645d69c90bbe901a6a7d0e42e"
+    },
+    {
+      "id": "eastern_bluebird",
+      "name": "Eastern Bluebird",
+      "version": 1,
+      "manifest": "downloadables/birds/eastern_bluebird/1/manifest.json",
+      "sha256": "a34742967ac947d688dc32e20ff789234323557c971780b29ad20f1e4d938e65"
+    },
+    {
+      "id": "eastern_kingbird",
+      "name": "Eastern Kingbird",
+      "version": 1,
+      "manifest": "downloadables/birds/eastern_kingbird/1/manifest.json",
+      "sha256": "1c6ec554543fee7b726c81d2e382f6234310769243492a2fc7d969faf3bf8ef4"
+    },
+    {
+      "id": "eastern_meadowlark",
+      "name": "Eastern Meadowlark",
+      "version": 1,
+      "manifest": "downloadables/birds/eastern_meadowlark/1/manifest.json",
+      "sha256": "fcf0c78a5d684708e64d7aeffbb26e30396b267403a57cd7d0829aee100379e2"
+    },
+    {
+      "id": "eastern_phoebe",
+      "name": "Eastern Phoebe",
+      "version": 1,
+      "manifest": "downloadables/birds/eastern_phoebe/1/manifest.json",
+      "sha256": "031f534ff1f4aa389eb65f66f81d7d9669c1eb1c8763fe1eb7220894ee21feff"
+    },
+    {
+      "id": "eastern_screech_owl",
+      "name": "Eastern Screech-Owl",
+      "version": 1,
+      "manifest": "downloadables/birds/eastern_screech_owl/1/manifest.json",
+      "sha256": "7173b8e710852861a97811a6a84c7b91622472e920231f53f45a828db484f967"
+    },
+    {
+      "id": "eastern_towhee",
+      "name": "Eastern Towhee",
+      "version": 1,
+      "manifest": "downloadables/birds/eastern_towhee/1/manifest.json",
+      "sha256": "43381130e063d8eeef1bff28c6aad6a283564463f7a42f818141283abb99e18e"
+    },
+    {
+      "id": "eastern_wood_pewee",
+      "name": "Eastern Wood-Pewee",
+      "version": 1,
+      "manifest": "downloadables/birds/eastern_wood_pewee/1/manifest.json",
+      "sha256": "b2c229c6e855b061c339665167876bdb3b4710959d0dfdb3292da792d2ea6a52"
+    },
+    {
+      "id": "eurasian_collared_dove",
+      "name": "Eurasian Collared-Dove",
+      "version": 1,
+      "manifest": "downloadables/birds/eurasian_collared_dove/1/manifest.json",
+      "sha256": "60898c42ca7c95747ca967d2692887bde3efbc5f647a794abe62c27d6defdf0e"
+    },
+    {
+      "id": "european_starling",
+      "name": "European Starling",
+      "version": 1,
+      "manifest": "downloadables/birds/european_starling/1/manifest.json",
+      "sha256": "b3e753b6b461f4897b1e4716de82b2f2b3fa372839649b451a3e3826b2ec0c72"
+    },
+    {
+      "id": "field_sparrow",
+      "name": "Field Sparrow",
+      "version": 1,
+      "manifest": "downloadables/birds/field_sparrow/1/manifest.json",
+      "sha256": "baa9d2e022e7af4735bf5c7487d492783b189472607f168e8b07d800359e7e00"
+    },
+    {
+      "id": "fox_sparrow",
+      "name": "Fox Sparrow",
+      "version": 1,
+      "manifest": "downloadables/birds/fox_sparrow/1/manifest.json",
+      "sha256": "aceb3181b35e2ae052de3f721fb75fd9760f9a4534eb6683ffd532c266b07357"
+    },
+    {
+      "id": "gray_catbird",
+      "name": "Gray Catbird",
+      "version": 1,
+      "manifest": "downloadables/birds/gray_catbird/1/manifest.json",
+      "sha256": "e350b2b52c38b4f4e16cd7d52eeded8fb6582453848205561b97d164d9c35b99"
+    },
+    {
+      "id": "great_blue_heron",
+      "name": "Great Blue Heron",
+      "version": 1,
+      "manifest": "downloadables/birds/great_blue_heron/1/manifest.json",
+      "sha256": "bd2d4cb026db04322ca3f4c98026590392fcb1410cf717e736f30e7f935151f5"
+    },
+    {
+      "id": "great_crested_flycatcher",
+      "name": "Great Crested Flycatcher",
+      "version": 1,
+      "manifest": "downloadables/birds/great_crested_flycatcher/1/manifest.json",
+      "sha256": "3d02588ee7b444f72ea4a5403c8700b58391b3e95a167ce023906fd03397b787"
+    },
+    {
+      "id": "great_horned_owl",
+      "name": "Great Horned Owl",
+      "version": 1,
+      "manifest": "downloadables/birds/great_horned_owl/1/manifest.json",
+      "sha256": "b4810b5af8ac809d7bbf3657d5fd20274767e3f5d0d604059525b214e8e37152"
+    },
+    {
+      "id": "hairy_woodpecker",
+      "name": "Hairy Woodpecker",
+      "version": 1,
+      "manifest": "downloadables/birds/hairy_woodpecker/1/manifest.json",
+      "sha256": "32a10d06815c57596893f9c1d8eb2ca4f73e14015eb531240b40300b99bfc1aa"
+    },
+    {
+      "id": "hooded_warbler",
+      "name": "Hooded Warbler",
+      "version": 1,
+      "manifest": "downloadables/birds/hooded_warbler/1/manifest.json",
+      "sha256": "8f80a19d97869c398ae058981bdaf8a1966f08cad95724657dc2e93001069587"
+    },
+    {
+      "id": "house_finch",
+      "name": "House Finch",
+      "version": 1,
+      "manifest": "downloadables/birds/house_finch/1/manifest.json",
+      "sha256": "15c38af824056bb556e134205c5eccf6a6eff5ae8060198f02280f27de64acce"
+    },
+    {
+      "id": "house_sparrow",
+      "name": "House Sparrow",
+      "version": 1,
+      "manifest": "downloadables/birds/house_sparrow/1/manifest.json",
+      "sha256": "5d385e949cacdb9d41815a87712e5d4911bf305495799bfaf275509f620a8583"
+    },
+    {
+      "id": "house_wren",
+      "name": "House Wren",
+      "version": 1,
+      "manifest": "downloadables/birds/house_wren/1/manifest.json",
+      "sha256": "d90bb8ab0833e204a18a64acc6cabd84db5248f825f00a03ebc6f28e8a4c1218"
+    },
+    {
+      "id": "indigo_bunting",
+      "name": "Indigo Bunting",
+      "version": 1,
+      "manifest": "downloadables/birds/indigo_bunting/1/manifest.json",
+      "sha256": "d79883470f69c47d44e560db8ee3301aad2f98915616d794757d32016de7dd94"
+    },
+    {
+      "id": "killdeer",
+      "name": "Killdeer",
+      "version": 1,
+      "manifest": "downloadables/birds/killdeer/1/manifest.json",
+      "sha256": "03750d291a1a492bbc6f81fe83822e2cdead3c098852d8368959a94734fdb875"
+    },
+    {
+      "id": "mourning_dove",
+      "name": "Mourning Dove",
+      "version": 1,
+      "manifest": "downloadables/birds/mourning_dove/1/manifest.json",
+      "sha256": "14689c130f3a64873eef44478a44377a2346f11e3bb16cb47ea9a25facc00646"
+    },
+    {
+      "id": "northern_bobwhite",
+      "name": "Northern Bobwhite",
+      "version": 1,
+      "manifest": "downloadables/birds/northern_bobwhite/1/manifest.json",
+      "sha256": "6f988f5532087de9b03c62182cfa405464fca8b78c8f81d701735fb99f181867"
+    },
+    {
+      "id": "northern_cardinal",
+      "name": "Northern Cardinal",
+      "version": 1,
+      "manifest": "downloadables/birds/northern_cardinal/1/manifest.json",
+      "sha256": "484695a52f3319c442ab946add36508bb10b334af98643883932f8994665f53f"
+    },
+    {
+      "id": "northern_flicker",
+      "name": "Northern Flicker",
+      "version": 1,
+      "manifest": "downloadables/birds/northern_flicker/1/manifest.json",
+      "sha256": "5edd4d956903a441b1319dbb58a260af5ecd2bc7c05595c9ccb4534d2dc2279c"
+    },
+    {
+      "id": "northern_mockingbird",
+      "name": "Northern Mockingbird",
+      "version": 1,
+      "manifest": "downloadables/birds/northern_mockingbird/1/manifest.json",
+      "sha256": "e8c03a952e9f1b8cc834622cbff787d93e7e9d83b36a87ac8a56586f0cfed8c1"
+    },
+    {
+      "id": "northern_parula",
+      "name": "Northern Parula",
+      "version": 1,
+      "manifest": "downloadables/birds/northern_parula/1/manifest.json",
+      "sha256": "4f0ba556f25511453d3d4db4896a9b7d51ec1fdc3763fa3cbb01450c7c6498d8"
+    },
+    {
+      "id": "orchard_oriole",
+      "name": "Orchard Oriole",
+      "version": 1,
+      "manifest": "downloadables/birds/orchard_oriole/1/manifest.json",
+      "sha256": "5047ea3a284e15087eb5c42df05b74c261b38bbe53dcd5ca5d8e05f69219be3b"
+    },
+    {
+      "id": "osprey",
+      "name": "Osprey",
+      "version": 1,
+      "manifest": "downloadables/birds/osprey/1/manifest.json",
+      "sha256": "a0c6067d3263466b14ee2e544b1cf4a8328d1794e95ced2b0cbb5122503bcd70"
+    },
+    {
+      "id": "ovenbird",
+      "name": "Ovenbird",
+      "version": 1,
+      "manifest": "downloadables/birds/ovenbird/1/manifest.json",
+      "sha256": "8726def92fd46235a2e733ba9c454e597879ca187474a3452fc20e7c8e252bf0"
+    },
+    {
+      "id": "painted_bunting",
+      "name": "Painted Bunting",
+      "version": 1,
+      "manifest": "downloadables/birds/painted_bunting/1/manifest.json",
+      "sha256": "89e7f1e7181b3a72c8a3378359e93b5e95126916ca82e1aab438b03be04ce7ad"
+    },
+    {
+      "id": "palm_warbler",
+      "name": "Palm Warbler",
+      "version": 1,
+      "manifest": "downloadables/birds/palm_warbler/1/manifest.json",
+      "sha256": "5a57b0b91e7d7727f31bc38d95a52e5dd6263d54e9242289efc78f2ad16b3c44"
+    },
+    {
+      "id": "pileated_woodpecker",
+      "name": "Pileated Woodpecker",
+      "version": 1,
+      "manifest": "downloadables/birds/pileated_woodpecker/1/manifest.json",
+      "sha256": "2b47369090a261119b196bdd1b15bb30ffdd505efcb955b960ba20ab23c38d75"
+    },
+    {
+      "id": "pine_siskin",
+      "name": "Pine Siskin",
+      "version": 1,
+      "manifest": "downloadables/birds/pine_siskin/1/manifest.json",
+      "sha256": "f0e3ba39c8460083bef7f48a8ef4f590f09d9e17ebfafa67eff7de9ff018922d"
+    },
+    {
+      "id": "pine_warbler",
+      "name": "Pine Warbler",
+      "version": 1,
+      "manifest": "downloadables/birds/pine_warbler/1/manifest.json",
+      "sha256": "b3657e72f2e33ef4aa47fefacf7e064a30a04a4a2a24c7664f1600b5ec0f34ac"
+    },
+    {
+      "id": "prothonotary_warbler",
+      "name": "Prothonotary Warbler",
+      "version": 1,
+      "manifest": "downloadables/birds/prothonotary_warbler/1/manifest.json",
+      "sha256": "b2dbfb83940fdb00494676d65748d8010dad52f268de07a75ba78e5c4361061e"
+    },
+    {
+      "id": "purple_finch",
+      "name": "Purple Finch",
+      "version": 1,
+      "manifest": "downloadables/birds/purple_finch/1/manifest.json",
+      "sha256": "745764451c39615a5f6e91e941775bd6361721aedb7f74ce1407add1b49088bd"
+    },
+    {
+      "id": "purple_martin",
+      "name": "Purple Martin",
+      "version": 1,
+      "manifest": "downloadables/birds/purple_martin/1/manifest.json",
+      "sha256": "08c7e0d44dae4624b23b8bea1a8da94385dc7bf5130b2b6653b4dc054e912027"
+    },
+    {
+      "id": "red_bellied_woodpecker",
+      "name": "Red-bellied Woodpecker",
+      "version": 1,
+      "manifest": "downloadables/birds/red_bellied_woodpecker/1/manifest.json",
+      "sha256": "c5d46abe6d5c87e583857b098b4d27a31140ca8af888f2dd2788205dff523583"
+    },
+    {
+      "id": "red_breasted_nuthatch",
+      "name": "Red-breasted Nuthatch",
+      "version": 1,
+      "manifest": "downloadables/birds/red_breasted_nuthatch/1/manifest.json",
+      "sha256": "59c1b7890f5aa0e13622610b69ad932a547528ea04d2ea08ab199b2db84420f2"
+    },
+    {
+      "id": "red_eyed_vireo",
+      "name": "Red-eyed Vireo",
+      "version": 1,
+      "manifest": "downloadables/birds/red_eyed_vireo/1/manifest.json",
+      "sha256": "d3a8ad890740dc72a9d3b561673f6a96d581df08fe2250deb041c62b537f423c"
+    },
+    {
+      "id": "red_headed_woodpecker",
+      "name": "Red-headed Woodpecker",
+      "version": 1,
+      "manifest": "downloadables/birds/red_headed_woodpecker/1/manifest.json",
+      "sha256": "c5d71f0b0775bec39d54669b2fcec231f9bee55b23cb041d160c39ac1770eedd"
+    },
+    {
+      "id": "red_shouldered_hawk",
+      "name": "Red-shouldered Hawk",
+      "version": 1,
+      "manifest": "downloadables/birds/red_shouldered_hawk/1/manifest.json",
+      "sha256": "9a9478628c30b38bb91fa266e1181c6d38dc73cb45f57b49491fdae98cf4f9ad"
+    },
+    {
+      "id": "red_tailed_hawk",
+      "name": "Red-tailed Hawk",
+      "version": 1,
+      "manifest": "downloadables/birds/red_tailed_hawk/1/manifest.json",
+      "sha256": "766c5d368e7b205b5796f0a7b831be6e76e5d583120edf42d2f8bba22a1ad955"
+    },
+    {
+      "id": "red_winged_blackbird",
+      "name": "Red-winged Blackbird",
+      "version": 1,
+      "manifest": "downloadables/birds/red_winged_blackbird/1/manifest.json",
+      "sha256": "6d41b4ed75c0c23bcaddaedf066c5e08dad6c8466903085a87165014b6862b4e"
+    },
+    {
+      "id": "rock_pigeon",
+      "name": "Rock Pigeon",
+      "version": 1,
+      "manifest": "downloadables/birds/rock_pigeon/1/manifest.json",
+      "sha256": "e83a807dbcb8a815b17f70d91436fbd46759f8c318a85dc19aa46b00e19295bd"
+    },
+    {
+      "id": "rose_breasted_grosbeak",
+      "name": "Rose-breasted Grosbeak",
+      "version": 1,
+      "manifest": "downloadables/birds/rose_breasted_grosbeak/1/manifest.json",
+      "sha256": "5296af27409e12fa38818d7aedc92ab1ac35b8d13a4f7877b61fdf4bd643d889"
+    },
+    {
+      "id": "ruby_throated_hummingbird",
+      "name": "Ruby-throated Hummingbird",
+      "version": 1,
+      "manifest": "downloadables/birds/ruby_throated_hummingbird/1/manifest.json",
+      "sha256": "9fad860fa244519589d058415444ba88d6db8210b331cc3904d475f26c515f9e"
+    },
+    {
+      "id": "savannah_sparrow",
+      "name": "Savannah Sparrow",
+      "version": 1,
+      "manifest": "downloadables/birds/savannah_sparrow/1/manifest.json",
+      "sha256": "aa7507bfacff0c0c8b141b0f741e1fc43e33344267294704f9168e8a516920d2"
+    },
+    {
+      "id": "scarlet_tanager",
+      "name": "Scarlet Tanager",
+      "version": 1,
+      "manifest": "downloadables/birds/scarlet_tanager/1/manifest.json",
+      "sha256": "b5a65f648c43fc2bbd9bcaa7fcdda28796814a06311b6d7f9e8a8f30125a27c8"
+    },
+    {
+      "id": "sharp_shinned_hawk",
+      "name": "Sharp-shinned Hawk",
+      "version": 1,
+      "manifest": "downloadables/birds/sharp_shinned_hawk/1/manifest.json",
+      "sha256": "7dcedfeda63e657341f25c6478e11cee7e57fd7913025eb1c3ca69b8c3b38bac"
+    },
+    {
+      "id": "song_sparrow",
+      "name": "Song Sparrow",
+      "version": 1,
+      "manifest": "downloadables/birds/song_sparrow/1/manifest.json",
+      "sha256": "debb479ff2129730c34d10da09a4c87e761b1968975bafb5421244b27a364104"
+    },
+    {
+      "id": "spotted_towhee",
+      "name": "Spotted Towhee",
+      "version": 1,
+      "manifest": "downloadables/birds/spotted_towhee/1/manifest.json",
+      "sha256": "900c873f75daf88aefd6e302243be205fe65e814436a2c28b2262db81e07552b"
+    },
+    {
+      "id": "summer_tanager",
+      "name": "Summer Tanager",
+      "version": 1,
+      "manifest": "downloadables/birds/summer_tanager/1/manifest.json",
+      "sha256": "1b1e0ee13504ab6517ce8c04471d7bb52a44b64485a8164c0a5a28d09c0d3134"
+    },
+    {
+      "id": "swamp_sparrow",
+      "name": "Swamp Sparrow",
+      "version": 1,
+      "manifest": "downloadables/birds/swamp_sparrow/1/manifest.json",
+      "sha256": "f615411faa877531fe48d491886cb6f9a40fcdb407c6c7166c5349a2ac6ccd60"
+    },
+    {
+      "id": "tree_swallow",
+      "name": "Tree Swallow",
+      "version": 1,
+      "manifest": "downloadables/birds/tree_swallow/1/manifest.json",
+      "sha256": "1d4327f1c9883b537f1b59fbb5247fc00e7d78a85bd4672eb845b5a15c87fbdf"
+    },
+    {
+      "id": "tufted_titmouse",
+      "name": "Tufted Titmouse",
+      "version": 1,
+      "manifest": "downloadables/birds/tufted_titmouse/1/manifest.json",
+      "sha256": "553c6f3a82f17ca10f63260f317eaf63230d2c51b0b22be110d0337c6a0000f2"
+    },
+    {
+      "id": "turkey_vulture",
+      "name": "Turkey Vulture",
+      "version": 1,
+      "manifest": "downloadables/birds/turkey_vulture/1/manifest.json",
+      "sha256": "5494ca56178bb4e6f10b3f4483fa6c7e6ac5b9453d35cbdab6bb5d63eadbc545"
+    },
+    {
+      "id": "white_breasted_nuthatch",
+      "name": "White-breasted Nuthatch",
+      "version": 1,
+      "manifest": "downloadables/birds/white_breasted_nuthatch/1/manifest.json",
+      "sha256": "11888ff0326245868867b03059c68ae521c7b3c5aeba991c2003dd7466e7379e"
+    },
+    {
+      "id": "white_crowned_sparrow",
+      "name": "White-crowned Sparrow",
+      "version": 1,
+      "manifest": "downloadables/birds/white_crowned_sparrow/1/manifest.json",
+      "sha256": "c112380bdfa3a395f05529eca0acdb6614413e4aa6297288267c73cd80518909"
+    },
+    {
+      "id": "white_eyed_vireo",
+      "name": "White-eyed Vireo",
+      "version": 1,
+      "manifest": "downloadables/birds/white_eyed_vireo/1/manifest.json",
+      "sha256": "a830ac6c4fc9400aa1a1499a66c8dc40a4ee2017522c9e1d32711b303e276b01"
+    },
+    {
+      "id": "white_throated_sparrow",
+      "name": "White-throated Sparrow",
+      "version": 1,
+      "manifest": "downloadables/birds/white_throated_sparrow/1/manifest.json",
+      "sha256": "ee4801b0d2716ed66460b0fa70853d59e5b74d9b0fc20e095df5f653a5cbc924"
+    },
+    {
+      "id": "wild_turkey",
+      "name": "Wild Turkey",
+      "version": 1,
+      "manifest": "downloadables/birds/wild_turkey/1/manifest.json",
+      "sha256": "21fa91d8c084dceb314127f9ea4a171f55d1d657499c188d2ec639f8bf368881"
+    },
+    {
+      "id": "winter_wren",
+      "name": "Winter Wren",
+      "version": 1,
+      "manifest": "downloadables/birds/winter_wren/1/manifest.json",
+      "sha256": "ef14b9b0be034e9d53428efd12dbed02560d5e789e21391300e9a06c75c46a1e"
+    },
+    {
+      "id": "yellow_bellied_sapsucker",
+      "name": "Yellow-bellied Sapsucker",
+      "version": 1,
+      "manifest": "downloadables/birds/yellow_bellied_sapsucker/1/manifest.json",
+      "sha256": "9221063818b7ff9ad461fd553ffd2ac3ff2a95c78e319ab51da4fbffe9b581b2"
+    },
+    {
+      "id": "yellow_billed_cuckoo",
+      "name": "Yellow-billed Cuckoo",
+      "version": 1,
+      "manifest": "downloadables/birds/yellow_billed_cuckoo/1/manifest.json",
+      "sha256": "3392de5b479149e5d4ac3bb8fa7f24c93a78a1b820707c53f7b2d1a35eab5a72"
+    },
+    {
+      "id": "yellow_rumped_warbler",
+      "name": "Yellow-rumped Warbler",
+      "version": 1,
+      "manifest": "downloadables/birds/yellow_rumped_warbler/1/manifest.json",
+      "sha256": "08b20896c772b6c08737c17775d380dd20c2ebb29124d24f7e364e6eb8b8427b"
+    },
+    {
+      "id": "yellow_warbler",
+      "name": "Yellow Warbler",
+      "version": 1,
+      "manifest": "downloadables/birds/yellow_warbler/1/manifest.json",
+      "sha256": "9519fa490baea703363124df4a52087a435ff375dba5ab0ab701f3a3bdae38be"
+    }
+  ]
+}
