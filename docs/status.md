@@ -387,3 +387,18 @@ compiler input into smaller simulation/render resources. Both require core
 User approved committing and publishing both repositories on 2026-12-13.
 Birds v4/Fishbowl v2 validation, core package integration, 263 host tests and both
 target builds passed. Pico memory-failure resolution still requires device retry.
+
+## Fire downloadable module
+
+Fireplace package v3 is named Fire, with Fire (original flames), Fireplace
+(brick hearth) and Match (15-second burn, then spent until struck again).
+The internal fireplace ID, captions and default selections are preserved.
+Scene selection persists in ordinary module settings; Match timing is transient
+and pauses when inactive. Prior published packages are unchanged. Only HAL,
+Weather and Character remain protected starter modules. Physical rendering is
+unverified; no commit or push authorized.
+
+Fire validation: 277 core host tests, Python and browser JavaScript syntax,
+local support install/render/uninstall integration, support schema/checksum
+validation and both target builds passed. Normal builds exclude optional Fire.
+On-device appearance and burn pacing remain unverified. Not committed/pushed.

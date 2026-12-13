@@ -108,3 +108,10 @@ behavior.
 
 Character likenesses may involve third-party rights; this repository does not
 assert ownership of them. Bird photo licenses and attribution accompany each card.
+
+### Fire
+
+Download or update Fire (package ID `fireplace`, v3), then choose Fire, Fireplace
+or Match on its controls page. Match burns for 15 seconds of active animation
+and stays spent until Strike match is pressed or the scene is selected again.
+The selected scene and existing COZY caption are preserved across restarts.
