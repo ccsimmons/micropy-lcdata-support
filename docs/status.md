@@ -41,3 +41,13 @@ Added separate removable character files characters/snoopy.json, wall_e.json and
 ## Publication authorization — 2026-12-13
 
 User explicitly requested commit and push of the character repository. Reviewed pending changes: LCData identity documentation, seven-entry checksum catalog and new Snoopy/WALL-E/Pac-Man version-1 JSON files. Existing four artwork files remain unchanged. Regenerated/validated catalog before committing; publication targets origin/main in ccsimmons/micropy-lcdata-characters. Parent application changes are excluded. Hardware rendering remains unverified.
+
+
+## Snoopy redraw version 2 — 2026-12-13
+
+User requested a clearer Snoopy. Replaced separate head ellipses with one continuous long-muzzle/head silhouette; distinct nose/eye/smile, prominent floppy ear, seated body, red collar, dog feet and waving paw/blink. Four frames with revised sequence, unchanged schema/ID/caption/size. Bumped Snoopy 1 to 2 and regenerated its catalog checksum, preserving other six character files/versions. Inspected enlarged four-frame pixel preview. Catalog generator validates seven entries; parent loader compatibility checked. No physical visual approval claimed; revision not committed/pushed.
+
+
+## Snoopy v2 and README commit — 2026-12-13
+
+User authorized committing the character repository updates. Includes Snoopy v2 redraw and matching catalog checksum, README version/animation description and removal of the requested Felix detail paragraph. Catalog validation passes for seven characters; other character data unchanged. This action commits locally only; no push requested for this commit.

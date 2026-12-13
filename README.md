@@ -17,11 +17,9 @@ All default to uppercase scrolling **HELLO WORLD!**. These three are bundled wit
 | ID | Character | Version | Animation |
 | --- | --- | --- | --- |
 | `felix` | Felix the Cat | 2 | White-gloved hand wave, blink and curled-tail swish |
-| `snoopy` | Snoopy | 1 | Dancing feet, swinging paws and blink |
+| `snoopy` | Snoopy | 2 | Seated floppy-ear silhouette, paw wave and blink |
 | `wall_e` | WALL-E | 1 | Binocular-eye tilt, blink and gripper wave |
 | `pacman` | Pac-Man | 1 | Chomping mouth with a blue ghost gliding underneath |
-
-Felix is a removable/downloadable extra, not a protected built-in. His 36×56 black-and-white sprite uses a warm gray background and four frames at up to 3× integer scale, leaving the caption strip clear. The raised hand has a larger white glove, separated finger shapes and palm creases for readability against the black arm. Default caption is scrolling HELLO WORLD!; an existing shared Character caption stays unchanged. The artwork follows the approved retro pixel concept, simplified to the display's palette-indexed format. Actual Pico appearance is pending confirmation.
 
 ## Repository
 
@@ -103,3 +101,5 @@ The parent `config.py` catalog source and `scripts/sync_characters.py` default s
 Snoopy (40×56), WALL-E (44×56) and Pac-Man (40×56) are separate schema-1 JSON files, each version 1 with four pixel-art frames, looping timing and scrolling HELLO WORLD! default caption. They are removable downloads, not new protected/bundled characters. A previously saved shared Character caption remains in effect. No app logic, dependencies or schema changes are required. Existing character artwork/versions remain unchanged.
 
 Once published, use Character → Check available characters → select the new entries → Download selected. The user authorized committing/pushing this character update on 2026-12-13. Host validation/loading passed; visual appearance on the actual panel and download acceptance remain unverified.
+
+Snoopy version 2 redraws the head as one continuous silhouette with a long muzzle, distinct eye, large floppy ear and seated dog body, with a paw-wave/blink sequence. The catalog version/checksum changes so devices with version 1 can discover the revision after publication. Publication of the revised catalog makes version 2 available to devices with version 1.

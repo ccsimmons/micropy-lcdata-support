@@ -32,9 +32,9 @@
     {
       "id": "snoopy",
       "name": "Snoopy",
-      "version": 1,
+      "version": 2,
       "file": "characters/snoopy.json",
-      "sha256": "9732adb728d0d3afcdb75283b7cb4fe6083f339fafff945cf1ac97cacdfd2d47"
+      "sha256": "49a5897885a116fc256b213d1d6c4ab626c2325a34c4339749f025557a7e9e2b"
     },
     {
       "id": "snowman",
