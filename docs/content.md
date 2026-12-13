@@ -10,7 +10,7 @@ build outputs. No wiring, GPIO or firmware requirement changes.
 
 The intended raw base is configured once as SUPPORT_BASE_URL. Root discovery is
 catalog.json; category endpoints are modules/catalog.json,
-characters/catalog.json and themes/catalog.json. The user approved support publication on 2026-12-13. After verified publication,
+downloadables/characters/catalog.json and themes/catalog.json. The user approved support publication on 2026-12-13. After verified publication,
 the application uses SUPPORT_PUBLISHED=True for category endpoints. Existing
 installed packages and characters still work offline. Older firmware must be
 updated for the new character catalog location.
@@ -50,7 +50,7 @@ below data/content, never core files or secrets.py.
 Characters retain the existing strict schema-1 catalog and animation format.
 Artwork files remain at most 48 KiB, 16-character library/catalog limit, 64x64
 logical dimensions, 8 frames and 16,384 total pixels. Missing legacy versions
-mean 1. File values remain characters/<id>.json relative to repository root.
+mean 1. File values remain downloadables/characters/<id>.json relative to repository root.
 Santa/Rudolph/Snowman protection is enforced by core policy. Existing downloaded
 characters require no file migration and artwork versions/checksums are unchanged.
 
@@ -198,7 +198,7 @@ one. Storage protection does not prevent recovery disable/rollback.
 
 Character has its own operating-mode package at
 `modules/character/1/manifest.json`; artwork stays independent at
-`characters/catalog.json` and `characters/<id>.json`. Existing `/character` controls
+`downloadables/characters/catalog.json` and `downloadables/characters/<id>.json`. Existing `/character` controls
 and `/api/characters` check/download/remove endpoints remain. Character module
 protection is independent from Santa/Rudolph/Snowman artwork protection.
 
@@ -215,3 +215,35 @@ The user approved committing/pushing the updated support catalog/packages and
 core 0.2.0 on 2026-12-13. Deploy the updated initial build before installing these
 new package versions from the live catalog. Keep secrets.py and existing data settings
 when deploying; no root-file migration was added.
+
+
+## Shared downloadable libraries — LCData 0.3.0
+
+Module manifests may declare `library: {id, name, format, selection, default}`.
+Library discovery is `downloadables/catalog.json`; individual catalogs live at
+`downloadables/<id>/catalog.json`. Package library manifests/files use
+`downloadables/<id>/<item>/<version>/`. Character schema-1 files keep their data
+format and checksums under `downloadables/characters/`. Module/theme catalogs and
+immutable existing package versions stay separate.
+
+Core provides `context.library.catalog` (bounded installed metadata) and
+`context.library.load(id)` (validated data or a verified Python namespace).
+`character_v1` and `python_v1` are storage-format adapters behind this
+interface. Games implement `create(seed)` / `update(active_ms, canvas)` inside
+the Video Game lifecycle; no independent render loop or driver ownership.
+
+Both modules use `GET /api/library?module=<module-id>` and POST `/api/library`
+with `{module, action, id}` for select/install/remove, or `{module, action: check}`.
+The same web controls serve both and future declared libraries. Character-specific
+HTTP/context/path compatibility is removed. Only core policy protects artwork
+Santa/Rudolph/Snowman; remote declarations cannot grant protection. Existing
+artwork schemas/versions and device paths remain unchanged. See [games](games.md).
+
+The integration, package synchronization and both builds are complete locally.
+Publication still requires separate approval; these moved/new endpoints are not
+live. Core 0.3.0 and Character v2 must be deployed together. No device validation
+has been inferred from host checks.
+
+Generic `json_v1` libraries use the same package registry, installer and controls,
+loading bounded JSON with no executable files; `python_v1` libraries load verified
+Python namespaces. New library IDs require no module-specific core service.

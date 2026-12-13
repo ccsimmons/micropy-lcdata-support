@@ -1,3 +1,22 @@
+# Current publication approval — 2026-12-13
+
+The user explicitly requested "push all changes" for the shared-library and
+Video Game work in both LCData repositories. This authorizes committing/pushing
+the reviewed current changes; it does not authorize unrelated future publication.
+
+# Current downloadable-library instructions — 2026-12-13
+
+The user explicitly approved shared library architecture for Character, Video Game
+and future modules. This supersedes older root-path and Character-API compatibility
+notes below. Repository content lives under `downloadables/characters/` and
+`downloadables/games/`; `downloadables/catalog.json` discovers libraries. Keep module
+code under `modules/`. Character v2 and Video Game declare `library` metadata and
+use generic `context.library` and `/api/library` controls. Do not restore old
+Character HTTP/context/catalog aliases. Keep artwork bytes/schema/versions and
+protected IDs unchanged. Existing device artwork and caption paths stay in place.
+Core 0.3.0 integration and both builds are local, not published. No commit/push
+is authorized for this work. There is no remaining game-core-integration.patch.
+
 # LCData Support working notes
 
 This repository is LCData's support content source. Local checkout:

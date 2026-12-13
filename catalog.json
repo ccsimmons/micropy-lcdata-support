@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "categories": [
     {
       "id": "modules",
@@ -10,15 +10,15 @@
       ]
     },
     {
-      "id": "characters",
-      "catalog": "characters/catalog.json",
+      "id": "themes",
+      "catalog": "themes/catalog.json",
       "schemas": [
         1
       ]
     },
     {
-      "id": "themes",
-      "catalog": "themes/catalog.json",
+      "id": "downloadables",
+      "catalog": "downloadables/catalog.json",
       "schemas": [
         1
       ]

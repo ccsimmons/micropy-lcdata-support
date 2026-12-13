@@ -3,17 +3,21 @@ from pathlib import Path
 import hashlib
 import json
 import sys
-from content_data import validate_manifest, validate_catalog, validate_theme
+from content_data import validate_manifest, validate_catalog, validate_theme, validate_library_package
 
 ROOT=Path(__file__).resolve().parents[1]
 check='--check' in sys.argv
-for category in ('modules','themes'):
-    path=ROOT/category/'catalog.json'
+libraries=json.loads((ROOT/'downloadables/catalog.json').read_text())['libraries']
+for category,folder in [('modules',ROOT/'modules'),('themes',ROOT/'themes')]+[(i['id'],ROOT/'downloadables'/i['id']) for i in libraries if i['format']!='character_v1']:
+    path=folder/'catalog.json'
     previous=validate_catalog(json.loads(path.read_text()),category)
     old={i['manifest']:i for i in previous['items']}
     entries=[]
-    for source in sorted((ROOT/category).glob('*/*/manifest.json')):
+    for source in sorted(folder.glob('*/*/manifest.json')):
         manifest=validate_manifest(json.loads(source.read_text()),category)
+        if category not in ('modules','themes'):
+            definition=next(i for i in libraries if i['id']==category)
+            validate_library_package(manifest,definition)
         if source.parent.name!=str(manifest['version']) or source.parent.parent.name!=manifest['id']:
             raise ValueError('Package location does not match identity')
         for item in manifest['files']:

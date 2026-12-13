@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "category": "games",
+  "id": "pole_position",
+  "name": "Pole Position",
+  "description": "120-second racing demo, followed by a ten-second frozen wreck.",
+  "author": "ccsimmons",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.3.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "game.py",
+  "files": [
+    {
+      "path": "game.py",
+      "bytes": 1860,
+      "sha256": "c923287345cbcb7097b85f09329b1a200694443e276546cbcf791134134664b8"
+    }
+  ]
+}

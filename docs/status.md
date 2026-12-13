@@ -241,3 +241,56 @@ Support validation uses this release's two-category package schema and ten-entry
 module catalog. Current core host suite passes 162 tests; package integration
 respects compatibility and skips unrelated future-core packages. No device test
 is claimed. Live endpoint and GitHub workflow verification follow the push.
+
+## Video Game demo packages — 2026-12-13
+
+Added removable video_game v1 and independent games/catalog.json with Pac-Man,
+Pitfall, Tetris and Pole Position v1. Pac-Man is intended for initial deployment;
+other games are optional downloads. All require proposed LCData 0.3.0. The player
+runs 120-second autonomous demos, holds Pole Position's wreck for ten seconds,
+then shows Game Over and Please deposit a quarter to continue for ten seconds
+before restarting. Existing character artwork and committed packages unchanged.
+
+Support validation and five simulation tests pass; host pixel previews inspected.
+Automatic approval review rejected editing the separate app checkout, so those
+changes remain unapplied. docs/game-core-integration.patch prepares game library,
+installer/storage category, Select game/Restart controls, initial Pac-Man sync and
+build integration. In a temporary app copy the draft passes 165 host tests, local
+support integration, syntax checks and both target builds. Actual app integration,
+publication and device acceptance are pending. No commit/push/hardware claim.
+
+## Shared libraries completed locally — 2026-12-13
+
+User approved a generic core architecture for Character, Video Game and future
+modules, requested removal of Character backward compatibility and grouping all
+module downloads under `downloadables/`. Moved seven character JSON files without
+changing bytes, versions or schema. Their catalog now uses repository-relative
+`downloadables/characters/<id>.json` paths. Added `downloadables/catalog.json`
+for library discovery and `downloadables/games/catalog.json` for all four demos.
+Character v2 and Video Game v1 declare their library; Character v1 is immutable.
+
+Applied generic library/store/installer/runtime/HTTP/UI integration in the app
+checkout with the user's explicit approval. Both formats use `context.library`
+and `/api/library`, with the same select/check/install/remove controls. No old
+Character API, `/santa`, context alias or catalog-path compatibility remains.
+Fixed module/artwork protection and saved captions are preserved. Initial builds
+contain Video Game/Pac-Man; other demos are optional. No automatic reseeding.
+
+Actual app checks pass: 169 host tests, syntax check, local support integration,
+and both builds (73 Pico / 72 XIAO files). Support validation and five demo tests
+pass; artwork checksums are preserved. Removed game-core-integration.patch after
+application and verification. Prior pending/unapplied entries above are history.
+No commit/push/live publication, MicroPython or hardware validation was performed.
+
+Final generic-format check: JSON data and Python namespace libraries both pass;
+new library IDs are metadata-driven. Browser scripts parse and HTML IDs are unique.
+
+## Shared-library publication authorized — 2026-12-13
+
+User explicitly requested committing/pushing all current changes in both app and
+support repositories. Publication includes generic module libraries, Character v2,
+Video Game with initial Pac-Man, optional Pitfall/Tetris/Pole Position, and the
+new downloadables/ source paths. Reviewed initial package files are included in
+Git; private settings, credentials and generated builds remain excluded. Host
+checks are required before push; no device validation is claimed. Earlier
+unpublished/no-approval status entries above describe prior checkpoints.

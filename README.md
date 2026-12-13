@@ -16,12 +16,14 @@ Raw base: `https://raw.githubusercontent.com/ccsimmons/micropy-lcdata-support/ma
 | Path | Purpose |
 | --- | --- |
 | `catalog.json` | Category discovery, root revision and supported schema versions |
-| `characters/catalog.json` | Existing schema-1 character metadata/checksums |
+| `downloadables/characters/catalog.json` | Existing schema-1 character metadata/checksums |
 | `modules/catalog.json` | Independently revised module catalog |
 | `themes/catalog.json` | Independently revised theme catalog |
+| `downloadables/catalog.json` | Discovery index for module-owned content libraries |
+| `downloadables/games/catalog.json` | Downloadable demo packages |
 
 Character catalog `file` values stay repository-root-relative
-`characters/<id>.json`, not relative to the category directory. The new client
+`downloadables/characters/<id>.json`, not relative to the category directory. The new client
 resolves these paths explicitly. Character schema, artwork, versions and protected
 IDs do not change. A previously downloaded character contains no repository URL.
 Device paths stay `data/characters/builtin/` and `data/characters/downloaded/`.
@@ -39,7 +41,7 @@ Device paths stay `data/characters/builtin/` and `data/characters/downloaded/`.
 | Character | pacman | 1 | Chomping mouth and blue ghost |
 | Module | hourglass | 2 | Full one-minute sand animation |
 | Module | fireplace | 2 | Full procedural fireplace animation |
-| Module | character | 1 | Character mode |
+| Module | character | 2 | Character mode |
 | Module | christmas_tree | 1 | Christmas Tree mode |
 | Module | fishbowl | 1 | Fishbowl mode |
 | Module | hal | 1 | HAL mode |
@@ -90,8 +92,29 @@ non-removable built-ins, enforced by ID policy. They use the same
 Content → Modules supports Uninstall for the other seven. Uninstalled modules
 leave the selector and stay removed after reboot; reinstall uses the catalog.
 Initial builds include all ten to preserve the existing setup. Character artwork
-keeps its independent `characters/catalog.json` endpoint. See
+keeps its independent `downloadables/characters/catalog.json` endpoint. See
 [package storage, lifecycle and deployment](docs/content.md).
 
 The user approved publication of core 0.2.0 and all ten module packages on
 2026-12-13. Deploy the corresponding core build to use these package versions.
+
+## Module content libraries — LCData 0.3.0
+
+Module code stays in `modules/`. Downloadable content is grouped under
+`downloadables/<library-id>/`, with its own catalog and a shared discovery index
+at `downloadables/catalog.json`. Character v2 and Video Game v1 declare libraries
+in their package manifests. Core supplies one library interface and one set of
+selection/install/remove controls; new library IDs do not require core routes.
+
+Video Game includes Pac-Man initially. Pitfall, Tetris and Pole Position are
+optional demo downloads. Each runs for 120 seconds; Pole Position holds its
+wreck for ten seconds. Each then shows Game Over / Please deposit a quarter to
+continue for ten seconds before repeating. These are original pixel adaptations
+for the LCD and have no play controls. See [game details](docs/games.md).
+
+The matching app integration and both builds are complete locally. Old Character
+HTTP APIs, context aliases and catalog-path compatibility have been removed.
+Character artwork bytes, versions and schema remain unchanged; device artwork
+storage and saved caption paths remain in place. Deploy core 0.3.0 with Character
+v2. Host checks passed. The user authorized publication on 2026-12-13; device
+validation remains pending.

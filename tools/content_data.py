@@ -32,7 +32,7 @@ def semver(value):
 
 
 def validate_catalog(data, category):
-    require(category in CATEGORIES, 'Unknown category')
+    require(package_category(category), 'Unknown category')
     require(isinstance(data,dict) and set(data)=={'schema','revision','category','items'}, 'Invalid content catalog')
     require(type(data['schema']) is int and data['schema']==1 and data['category']==category and integer(data['revision'],1,65535), 'Unsupported content catalog')
     require(isinstance(data['items'],list) and len(data['items'])<=MAX_ITEMS, 'Catalog too large')
@@ -41,7 +41,7 @@ def validate_catalog(data, category):
         require(isinstance(item,dict) and set(item)=={'id','name','version','manifest','sha256'}, 'Invalid catalog item')
         require(valid_id(item['id']) and item['id'] not in seen and integer(item['version'],1,65535), 'Invalid content identity')
         require(isinstance(item['name'],str) and 1<=len(item['name'])<=48 and all(32<=ord(c)<=126 for c in item['name']), 'Invalid content name')
-        require(item['manifest']==category+'/'+item['id']+'/'+str(item['version'])+'/manifest.json', 'Invalid manifest location')
+        require(item['manifest']==package_prefix(category)+'/'+item['id']+'/'+str(item['version'])+'/manifest.json', 'Invalid manifest location')
         digest(item['sha256'])
         seen.add(item['id'])
     return data
@@ -49,8 +49,8 @@ def validate_catalog(data, category):
 
 def validate_manifest(data, category, expected=None):
     fields={'schema','category','id','name','description','author','version','api','min_lcdata','targets','capabilities','dependencies','entry','files'}
-    require(isinstance(data,dict) and set(data)==fields, 'Invalid package manifest')
-    require(type(data['schema']) is int and data['schema']==1 and data['category']==category and category in CATEGORIES, 'Unsupported package schema')
+    require(isinstance(data,dict) and set(data) in (fields,fields|{'library'}), 'Invalid package manifest')
+    require(type(data['schema']) is int and data['schema']==1 and data['category']==category and package_category(category), 'Unsupported package schema')
     require(valid_id(data['id']) and integer(data['version'],1,65535) and type(data['api']) is int and data['api']==1, 'Unsupported package API')
     for key,limit in (('name',48),('description',256),('author',64)):
         require(isinstance(data[key],str) and 1<=len(data[key])<=limit and all(32<=ord(c)<=126 for c in data[key]), 'Invalid package '+key)
@@ -69,9 +69,13 @@ def validate_manifest(data, category, expected=None):
         paths.add(path)
         total+=item['bytes']
     require(total<=MAX_PACKAGE and data['entry'] in paths, 'Invalid package entry/total size')
-    require(data['entry'].endswith('.py' if category=='modules' else '.json'), 'Invalid package entry type')
+    suffixes=('.py',) if category=='modules' else ('.json',) if category=='themes' else ('.py','.json')
+    require(data['entry'].endswith(suffixes), 'Invalid package entry type')
     if category=='themes':
         require(all(not p.endswith(('.py','.mpy')) for p in paths), 'Themes must not contain executable code')
+    if 'library' in data:
+        require(category=='modules', 'Only modules declare libraries')
+        validate_library(data['library'])
     if expected is not None:
         require(all(data[k]==expected[k] for k in ('id','name','version')), 'Catalog/manifest mismatch')
     return data
@@ -97,3 +101,31 @@ def validate_theme(data):
     require(isinstance(data['display'],dict) and set(data['display'])=={'border'} and type(data['display']['border']) is bool, 'Invalid display style')
     require(isinstance(data['modules'],list) and 1<=len(data['modules'])<=16 and all(valid_id(m) for m in data['modules']), 'Invalid theme compatibility')
     return data
+
+
+def package_category(category):
+    # Character schema 1 retains its data-only wire format, not executable packages.
+    return valid_id(category) and category not in ('characters','settings','installed')
+
+
+def validate_library(data):
+    require(isinstance(data,dict) and set(data)=={'id','name','format','selection','default'}, 'Invalid module library')
+    require(valid_id(data['id']) and data['id'] not in ('modules','themes','settings','installed'), 'Invalid library ID')
+    require(isinstance(data['name'],str) and 1<=len(data['name'])<=48 and all(32<=ord(c)<=126 for c in data['name']), 'Invalid library name')
+    require(data['format'] in ('character_v1','python_v1','json_v1'), 'Unsupported library format')
+    require(valid_id(data['selection']) and valid_id(data['default']), 'Invalid library selection')
+    require((data['id']=='characters')==(data['format']=='character_v1'), 'Character format/endpoint mismatch')
+    return data
+
+
+def package_prefix(category):
+    require(package_category(category), 'Unknown package category')
+    return category if category in CATEGORIES else 'downloadables/'+category
+
+
+def validate_library_package(manifest,definition):
+    require(manifest['category']==definition['id'], 'Library package/category mismatch')
+    suffix='.json' if definition['format']=='json_v1' else '.py'
+    require(manifest['entry'].endswith(suffix), 'Library entry/format mismatch')
+    if suffix=='.json':require(all(not f['path'].endswith(('.py','.mpy')) for f in manifest['files']), 'JSON libraries must not contain executable code')
+    return manifest

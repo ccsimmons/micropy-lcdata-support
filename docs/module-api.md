@@ -73,5 +73,37 @@ through the same catalog. See [storage and lifecycle](content.md).
 Native mode actions retain their existing persistence rules: feeding/starting
 does not serialize commands. Generic future module settings remain bounded JSON.
 Character receives context.character_store and keeps artwork under a separate
-characters/catalog.json endpoint. Weather uses shared provider/cache state;
+downloadables/characters/catalog.json endpoint. Weather uses shared provider/cache state;
 its renderer code unloads normally. Running Timer continues across views.
+
+
+## Shared downloadable libraries — LCData 0.3.0
+
+Module manifests may declare `library: {id, name, format, selection, default}`.
+Library discovery is `downloadables/catalog.json`; individual catalogs live at
+`downloadables/<id>/catalog.json`. Package library manifests/files use
+`downloadables/<id>/<item>/<version>/`. Character schema-1 files keep their data
+format and checksums under `downloadables/characters/`. Module/theme catalogs and
+immutable existing package versions stay separate.
+
+Core provides `context.library.catalog` (bounded installed metadata) and
+`context.library.load(id)` (validated data or a verified Python namespace).
+`character_v1` and `python_v1` are storage-format adapters behind this
+interface. Games implement `create(seed)` / `update(active_ms, canvas)` inside
+the Video Game lifecycle; no independent render loop or driver ownership.
+
+Both modules use `GET /api/library?module=<module-id>` and POST `/api/library`
+with `{module, action, id}` for select/install/remove, or `{module, action: check}`.
+The same web controls serve both and future declared libraries. Character-specific
+HTTP/context/path compatibility is removed. Only core policy protects artwork
+Santa/Rudolph/Snowman; remote declarations cannot grant protection. Existing
+artwork schemas/versions and device paths remain unchanged. See [games](games.md).
+
+The integration, package synchronization and both builds are complete locally.
+Publication still requires separate approval; these moved/new endpoints are not
+live. Core 0.3.0 and Character v2 must be deployed together. No device validation
+has been inferred from host checks.
+
+Generic `json_v1` libraries use the same package registry, installer and controls,
+loading bounded JSON with no executable files; `python_v1` libraries load verified
+Python namespaces. New library IDs require no module-specific core service.

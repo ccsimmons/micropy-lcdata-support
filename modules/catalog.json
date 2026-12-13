@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "revision": 3,
+  "revision": 4,
   "category": "modules",
   "items": [
     {
       "id": "character",
       "name": "Character",
-      "version": 1,
-      "manifest": "modules/character/1/manifest.json",
-      "sha256": "4e6bb97a8a96d0630a2dfeaf24697f3acff42b095be923e48ee44cd51754e781"
+      "version": 2,
+      "manifest": "modules/character/2/manifest.json",
+      "sha256": "775bc79323e2ed29103bf9506badad7ba77fae7f6a90333db42b36344e1b64fc"
     },
     {
       "id": "christmas_tree",
@@ -65,6 +65,13 @@
       "version": 1,
       "manifest": "modules/timer/1/manifest.json",
       "sha256": "6d53ddc15c93adbaa9b3d4b865c39ef58d056dd2161ba5e7eacd4e8d75e3289f"
+    },
+    {
+      "id": "video_game",
+      "name": "Video Game",
+      "version": 1,
+      "manifest": "modules/video_game/1/manifest.json",
+      "sha256": "fc7a64786213e2756f337111c96de10baf305168f0ef7dbed8810c8eec2eb381"
     },
     {
       "id": "weather",

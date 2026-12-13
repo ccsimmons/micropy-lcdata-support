@@ -73,7 +73,7 @@ def validate_catalog(data):
         if not integer(item.get('version',1),1,65535):
             raise ValueError('Invalid catalog version')
         seen.add(item['id'])
-        if item['file']!='characters/'+item['id']+'.json' or not isinstance(item['name'],str) or not 1<=len(item['name'])<=32:
+        if item['file']!='downloadables/characters/'+item['id']+'.json' or not isinstance(item['name'],str) or not 1<=len(item['name'])<=32:
             raise ValueError('Invalid catalog file')
         digest=item['sha256']
         if not isinstance(digest,str) or len(digest)!=64 or any(c not in '0123456789abcdef' for c in digest):

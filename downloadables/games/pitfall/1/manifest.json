@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "category": "games",
+  "id": "pitfall",
+  "name": "Pitfall",
+  "description": "Harry runs, jumps and swings across random jungle screens for 120 seconds.",
+  "author": "ccsimmons",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.3.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "game.py",
+  "files": [
+    {
+      "path": "game.py",
+      "bytes": 2422,
+      "sha256": "eadc15fc23d0043f3ec6e685b86f034ffb7bc14ca6567b55da4ac5fc6a76dcba"
+    }
+  ]
+}

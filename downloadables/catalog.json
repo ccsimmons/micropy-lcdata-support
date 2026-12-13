@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "libraries": [
+    {
+      "id": "characters",
+      "name": "Characters",
+      "format": "character_v1",
+      "catalog": "downloadables/characters/catalog.json"
+    },
+    {
+      "id": "games",
+      "name": "Games",
+      "format": "python_v1",
+      "catalog": "downloadables/games/catalog.json"
+    }
+  ]
+}
