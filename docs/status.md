@@ -294,3 +294,13 @@ new downloadables/ source paths. Reviewed initial package files are included in
 Git; private settings, credentials and generated builds remain excluded. Host
 checks are required before push; no device validation is claimed. Earlier
 unpublished/no-approval status entries above describe prior checkpoints.
+
+## Shared-library publication verified — 2026-12-13
+
+Published support implementation fcdc107 and matching app 37785d0 to origin/main
+in their existing repositories. All 51 live support catalogs/manifests/resources
+match local committed bytes over certificate-validated HTTPS. App initial Video
+Game/Pac-Man packages are tracked, while credentials, settings and build outputs
+remain excluded. All artwork moves are byte-identical. Both target builds and
+169 host tests passed before publication. No device deployment or hardware
+validation was performed. Earlier pending-publication entries are historical.

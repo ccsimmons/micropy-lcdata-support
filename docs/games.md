@@ -56,6 +56,7 @@ integration no longer needs a patch file; it has been removed.
 
 No legacy Character API/context/path compatibility remains. Existing artwork
 bytes/versions/schema and protected IDs are unchanged. Deploy core 0.3.0 and the
-new Character v2 together. Nothing from this addition has been committed, pushed,
-published to raw endpoints or device-tested. Physical readability, frame rate,
+new Character v2 together. Support packages and matching app commit 37785d0 were pushed on 2026-12-13.
+All 51 support catalogs/manifests/resources were verified over HTTPS. No device
+test or firmware deployment was performed. Physical readability, frame rate,
 heap and browser/device behavior remain unverified.

@@ -240,8 +240,8 @@ Santa/Rudolph/Snowman; remote declarations cannot grant protection. Existing
 artwork schemas/versions and device paths remain unchanged. See [games](games.md).
 
 The integration, package synchronization and both builds are complete locally.
-Publication still requires separate approval; these moved/new endpoints are not
-live. Core 0.3.0 and Character v2 must be deployed together. No device validation
+The user approved publication on 2026-12-13; the moved/new endpoints are live
+and all 51 catalogs/manifests/resources match committed bytes over HTTPS. Core 0.3.0 and Character v2 must be deployed together. No device validation
 has been inferred from host checks.
 
 Generic `json_v1` libraries use the same package registry, installer and controls,
