@@ -9,6 +9,13 @@
       "sha256": "b93b67c50618742f1697219b968a3224828c6966f6cca374f3ae32614b36cfb6"
     },
     {
+      "id": "pacman",
+      "name": "Pac-Man",
+      "version": 1,
+      "file": "characters/pacman.json",
+      "sha256": "7fbf9b6814221381c866aa513699ffc40fa355998aa3d5c56517f5ec14c56388"
+    },
+    {
       "id": "rudolph",
       "name": "Rudolph",
       "version": 1,
@@ -23,11 +30,25 @@
       "sha256": "ac7a214be1254d7be27d324fa790e49cd0972529047301bf39e943577d007948"
     },
     {
+      "id": "snoopy",
+      "name": "Snoopy",
+      "version": 1,
+      "file": "characters/snoopy.json",
+      "sha256": "9732adb728d0d3afcdb75283b7cb4fe6083f339fafff945cf1ac97cacdfd2d47"
+    },
+    {
       "id": "snowman",
       "name": "Snowman",
       "version": 1,
       "file": "characters/snowman.json",
       "sha256": "5f12fde74c118e0fd5d1dc88c0bc8f70f6472207f19908beaa678d5967882a55"
+    },
+    {
+      "id": "wall_e",
+      "name": "WALL-E",
+      "version": 1,
+      "file": "characters/wall_e.json",
+      "sha256": "9e6ed989cf2a82578be30add888776d17364a160c5f78989e310d0b68b9c4d24"
     }
   ]
 }

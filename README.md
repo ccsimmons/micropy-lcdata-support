@@ -1,6 +1,6 @@
-# Pico Newxie Characters
+# LCData Characters
 
-Small, data-only animated pixel characters for [Pico Newxie](https://github.com/ccsimmons/pico-newxie), running MicroPython on Raspberry Pi Pico 2 W and an Adafruit Newxie 135 × 240 display.
+Data-only animated pixel characters for [LCData](https://github.com/ccsimmons/micropy-lcdata), a programmable desktop display powered by MicroPython. The current application target is Raspberry Pi Pico 2 W with an Adafruit Newxie 135 × 240 display.
 
 ## Starter characters
 
@@ -17,6 +17,9 @@ All default to uppercase scrolling **HELLO WORLD!**. These three are bundled wit
 | ID | Character | Version | Animation |
 | --- | --- | --- | --- |
 | `felix` | Felix the Cat | 2 | White-gloved hand wave, blink and curled-tail swish |
+| `snoopy` | Snoopy | 1 | Dancing feet, swinging paws and blink |
+| `wall_e` | WALL-E | 1 | Binocular-eye tilt, blink and gripper wave |
+| `pacman` | Pac-Man | 1 | Chomping mouth with a blue ghost gliding underneath |
 
 Felix is a removable/downloadable extra, not a protected built-in. His 36×56 black-and-white sprite uses a warm gray background and four frames at up to 3× integer scale, leaving the caption strip clear. The raised hand has a larger white glove, separated finger shapes and palm creases for readability against the black arm. Default caption is scrolling HELLO WORLD!; an existing shared Character caption stays unchanged. The artwork follows the approved retro pixel concept, simplified to the display's palette-indexed format. Actual Pico appearance is pending confirmation.
 
@@ -37,9 +40,9 @@ There is no executable character code downloaded by the Pico. The Python tools r
 4. Inspect the animation/pixel art and review the resulting diff before publishing.
 5. Commit locally. Push to a public GitHub repository only when explicitly authorized.
 
-The public repository is [ccsimmons/pico-newxie-characters](https://github.com/ccsimmons/pico-newxie-characters), on branch `main`. The app uses this raw catalog URL:
+The public repository is [ccsimmons/micropy-lcdata-characters](https://github.com/ccsimmons/micropy-lcdata-characters), on branch `main`. The app uses this raw catalog URL:
 
-`https://raw.githubusercontent.com/ccsimmons/pico-newxie-characters/main/catalog.json`
+`https://raw.githubusercontent.com/ccsimmons/micropy-lcdata-characters/main/catalog.json`
 
 The root catalog and `characters/` paths must remain intact. If your owner/repo/branch differs, update `CHARACTER_CATALOG_URL` in the Pico app's config.py and redeploy it.
 
@@ -66,16 +69,37 @@ The renderer loops the sequence and optional palette cycle independently. Sprite
 
 A `palette_cycle` has one existing palette key, 1–8 RGB colors and the same number of durations (40–10000 ms). Palette colors interpolate by discrete steps, not gradients. Characters stay centered; baked frames can depict rotated/angled art or moving limbs.
 
-## Updating Pico Newxie
+## Updating LCData
 
-The app keeps protected starter JSON files in `characters/builtin/` and installed overrides/additions in `characters/downloaded/`. In Character mode, use **Check available characters** to fetch catalog metadata only. Select new characters using the checkboxes, then click **Download selected**. Only selected artwork files are fetched over certificate-validated HTTPS, checked against SHA-256/schema, and atomically installed. Installed IDs are excluded; no check or download runs automatically. If nothing new is listed, the page says **No new characters available**. Use the installed-extra checklist and **Remove selected** to remove one or several extras; the three defaults remain protected. Failed downloads preserve existing files. Removing a character from the catalog does not delete it from devices. Existing caption text is retained; defaults are for first entry into Character mode.
+The app keeps protected starter JSON files in `characters/builtin/` and installed overrides/additions in `characters/downloaded/`. In Character mode, use **Check available characters** to fetch catalog metadata only. Select new characters using the checkboxes, then click **Download selected**. Only selected artwork files are fetched over certificate-validated HTTPS, checked against SHA-256/schema, and atomically installed. Installed characters are excluded unless a higher version is available; no check or download runs automatically. If nothing new is listed, the page says **No new characters available**. Use the installed-extra checklist and **Remove selected** to remove one or several extras; the three defaults remain protected. Failed downloads preserve existing files. Removing a character from the catalog does not delete it from devices. Existing caption text is retained; defaults are for first entry into Character mode.
 
-App maintainers can refresh the bundled starter copies with `python3 scripts/sync_characters.py` in the Pico Newxie app repository. Built-in IDs are protected by application policy, not a flag controlled by downloaded data.
+App maintainers can refresh the bundled starter copies with `python3 scripts/sync_characters.py` in the LCData app repository. Built-in IDs are protected by application policy, not a flag controlled by downloaded data.
 
 ## Status and provenance
 
-Artwork was originally stored as code-native pixel grids in Pico Newxie. The JSON conversion preserves those grids, laughing/blinking frames and galloping poses. Rudolph follows the user's supplied pixel-art reference. Santa and Snowman are themed character designs; the repository does not assert ownership of third-party character likenesses. No license is assigned by this initialization; choose one before distributing if desired.
+Artwork was originally stored as code-native pixel grids in Pico Newxie, the former application name of LCData. The JSON conversion preserves those grids, laughing/blinking frames and galloping poses. Rudolph follows the user's supplied pixel-art reference. Santa and Snowman are themed character designs; the repository does not assert ownership of third-party character likenesses. No license is assigned by this initialization; choose one before distributing if desired.
 
 Host format validation is available. On-device GitHub download, TLS/clock behavior, RAM usage and updated animation require hardware confirmation. No credentials or tokens belong in this repository.
 
 Character and catalog entries include matching integer versions. New files start at 1; bump the version when revising artwork, then regenerate the catalog. Felix’s clearer white-gloved hand is version 2. The Pico lists version columns and offers only missing IDs or newer versions; all downloads/updates remain explicitly selected. Legacy unversioned files count as version 1.
+
+## Application and repository identity
+
+Application: **LCData** — A programmable desktop display powered by MicroPython. App checkout: `/Users/csimmons/repos/micropy-lcdata`; app repository: https://github.com/ccsimmons/micropy-lcdata; manual launcher: run_lcdata.py.
+
+This companion is now `micropy-lcdata-characters`, checkout `/Users/csimmons/repos/micropy-lcdata-characters`. The local directory, origin and GitHub identity were verified renamed before updating the production catalog URL. This documentation update does not alter character files, schema, versions or checksums. The original pico-newxie-characters name is retained here only as migration provenance. The parent application has Pico 2 W and experimental XIAO ESP32-C5 builds; this repository remains hardware-independent character data.
+
+## Validation and migration
+
+Run `python3 tools/make_catalog.py` from this repository. This validates all character files and regenerates the deterministic checksum catalog; this data-only repository has no separate firmware build or standalone test suite. Parent app validation uses `python3 scripts/check.py`, `python3 -m unittest discover -s tests -p 'test_*.py'` and `python3 scripts/build.py` from `/Users/csimmons/repos/micropy-lcdata`.
+
+Every catalog `file` is relative (`characters/<id>.json`), so downloads resolve beneath the renamed catalog's repository URL. No catalog file path or character ID changes for the rename. Previously downloaded data in the app's `characters/downloaded/` stays compatible: files contain data/versions, not the old repository URL. Missing legacy versions still mean version 1; no format migration or version bump is needed. Keep existing device captions, settings and downloaded characters when deploying the renamed app.
+
+The parent `config.py` catalog source and `scripts/sync_characters.py` default sibling path now use micropy-lcdata-characters. App firmware must be updated to use the new URL directly; do not rely on GitHub's old-name redirect. Parent firmware outputs are build/pico2w/ and build/xiao_esp32c5/. See [status](docs/status.md) for verification and pending manual checks. No commit or push was performed for these rename edits.
+
+
+## New animated extras — 2026-12-13
+
+Snoopy (40×56), WALL-E (44×56) and Pac-Man (40×56) are separate schema-1 JSON files, each version 1 with four pixel-art frames, looping timing and scrolling HELLO WORLD! default caption. They are removable downloads, not new protected/bundled characters. A previously saved shared Character caption remains in effect. No app logic, dependencies or schema changes are required. Existing character artwork/versions remain unchanged.
+
+Once published, use Character → Check available characters → select the new entries → Download selected. The user authorized committing/pushing this character update on 2026-12-13. Host validation/loading passed; visual appearance on the actual panel and download acceptance remain unverified.
