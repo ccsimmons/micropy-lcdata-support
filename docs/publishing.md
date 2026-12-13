@@ -54,3 +54,20 @@ A failed install preserves the registry's prior version; startup quarantine prev
 a downloaded default mode causing a repeated activation loop. Enable for retry is
 an explicit user action; a blocking module needs a reset before web access returns.
 Actual power interruption, heap and TLS behavior remain hardware test milestones.
+
+## All operating modes are packages — LCData 0.2.0
+
+All ten complete mode packages are staged locally. Hourglass/Fireplace v2 replace
+immutable adapter v1; eight other packages start at v1. They require core 0.2.0.
+Current built-ins are HAL/Weather/Character, marked non-removable by core policy
+without separate storage. Character artwork retains its independent endpoint.
+
+After support validation, sync initial payloads using scripts/sync_modules.py in
+core, run the full host/integration checks and both builds, then obtain approval
+to commit/push the updated support catalog and core. The user approved publication of this conversion and its new package versions
+on 2026-12-13. Keep old release paths immutable.
+
+Deploy full initial packages once, preserving secrets/settings/registry. A full
+package upload restores included modes even if previously uninstalled; omit those
+folders for a core-only update meant to preserve intentional removals. Later
+individual module install/update/uninstall uses the existing content manager.

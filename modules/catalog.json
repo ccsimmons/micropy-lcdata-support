@@ -1,21 +1,77 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "category": "modules",
   "items": [
     {
+      "id": "character",
+      "name": "Character",
+      "version": 1,
+      "manifest": "modules/character/1/manifest.json",
+      "sha256": "4e6bb97a8a96d0630a2dfeaf24697f3acff42b095be923e48ee44cd51754e781"
+    },
+    {
+      "id": "christmas_tree",
+      "name": "Christmas Tree",
+      "version": 1,
+      "manifest": "modules/christmas_tree/1/manifest.json",
+      "sha256": "b2d029a51c76b6ba58ff90be2313aa3636246ad31716c33fc3ae15894b6e3d48"
+    },
+    {
       "id": "fireplace",
       "name": "Fireplace",
+      "version": 2,
+      "manifest": "modules/fireplace/2/manifest.json",
+      "sha256": "d1e4925a60939cf98bca5dfce12158c879d3ee7183e9762874be925dbee2c481"
+    },
+    {
+      "id": "fishbowl",
+      "name": "Fishbowl",
       "version": 1,
-      "manifest": "modules/fireplace/1/manifest.json",
-      "sha256": "b0db9cdaf0aa7cbeb137b9634d855a6b7721b95fd591fde52181eb5a8a0658ee"
+      "manifest": "modules/fishbowl/1/manifest.json",
+      "sha256": "9fce6b0c04e1ce966eef6f414e5ac07e5e6779d04d788fbc90c651ce64f9ba09"
+    },
+    {
+      "id": "hal",
+      "name": "HAL",
+      "version": 1,
+      "manifest": "modules/hal/1/manifest.json",
+      "sha256": "a716d72650d91c929a743faa6864c0eb7b659e0c6a89abbfc1838be8263051fb"
     },
     {
       "id": "hourglass",
       "name": "Hourglass",
+      "version": 2,
+      "manifest": "modules/hourglass/2/manifest.json",
+      "sha256": "d916383a777c36dd5b6318c20be7a45d96a1558b403759e5c5172e5c5ae68fe5"
+    },
+    {
+      "id": "moon_phase",
+      "name": "Moon Phase",
       "version": 1,
-      "manifest": "modules/hourglass/1/manifest.json",
-      "sha256": "6180cb635800b60244b22b05444405e3a04fe9cb37cdff9cfc0de341ec4c834f"
+      "manifest": "modules/moon_phase/1/manifest.json",
+      "sha256": "b44c4710db1a91c36c4158d32f32adcab34406d9cec513b5431a9733693fe79c"
+    },
+    {
+      "id": "seasons",
+      "name": "Seasons",
+      "version": 1,
+      "manifest": "modules/seasons/1/manifest.json",
+      "sha256": "3b8a6df5e05dcbcb40051328fc0b0fdbf1386a6b7745183a008fa0025756e3cc"
+    },
+    {
+      "id": "timer",
+      "name": "Timer",
+      "version": 1,
+      "manifest": "modules/timer/1/manifest.json",
+      "sha256": "6d53ddc15c93adbaa9b3d4b865c39ef58d056dd2161ba5e7eacd4e8d75e3289f"
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "version": 1,
+      "manifest": "modules/weather/1/manifest.json",
+      "sha256": "186ac62384576485d639daad2c695218462569d8797ce66f00d1d86e9663ef8a"
     }
   ]
 }

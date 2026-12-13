@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "moon_phase",
+  "name": "Moon Phase",
+  "description": "Moon Phase operating mode for LCData",
+  "author": "ccsimmons",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.2.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "module.py",
+      "bytes": 2932,
+      "sha256": "a8b441179595f76e8e60d62ee43f1a2996a166a28bd7d4046e725f9cadf256ac"
+    }
+  ]
+}

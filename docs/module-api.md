@@ -21,23 +21,18 @@ activation. No module calls display.show(), starts hardware drivers, owns Wi-Fi,
 blocks with sleep, or writes a perpetual main loop. Core owns display presentation,
 network lifecycle and the orange offline overlay.
 
-`context.api/version/target/capabilities` identify services. `context.load(path)`
-reads a declared package resource; `context.python(path)` executes another declared
-.py file in a fresh namespace so multi-file modules need no global import-path
-changes. Access is scoped by declared package files, but Python itself is trusted
-and unsandboxed. `context.settings_path` is the module-specific data path;
-configure results are atomically persisted by core. Configuration data is bounded
-to 4 KiB on loading; keep writes equally small. `context.hourglass()` and
-`context.fireplace()` expose shared rendering implementations for the first
-adapter packages. `context.themes` provides the selected declarative theme service.
-Declare capabilities instead of assuming these services exist on future hardware.
+`context.api/version/target/capabilities` identify shared services.
+`context.load(path)` and `context.python(path)` load declared package resources;
+`context.settings_path` supplies ordinary module-specific settings.
+`context.character_store` is the shared validated artwork store, and
+`context.themes` exposes the selected declarative theme service. No mode renderer
+is supplied by core: the package defines its implementation and create() factory.
 
-The Hourglass proof of concept deliberately wraps the existing shared renderer
-and accepts `{ "color": "#E5BC69" }`. Fireplace currently accepts `{}` only.
-Their built-in modes remain unchanged. Independent future modules can draw their
-own scenes through the supplied display interface and reuse shared caption/text
-helpers. Import only MicroPython-compatible core/stdlib APIs; no third-party
-runtime dependencies, machine-specific bytecode or firmware assumptions.
+All ten standard module IDs use existing specialized controls and persistence.
+Generic future modules can use configure(values) and optional normalized settings
+results, bounded to 4 KiB. Timer/Feed-style actions are commands, not settings
+snapshots. Shared networking/weather-data acquisition stays in core; display
+rendering stays in the Weather module package.
 
 Example entry:
 
@@ -65,3 +60,18 @@ selection. Core's mode dropdown discovers installed compatible packages; unloade
 packages retain only small manifest/wrapper metadata. Installing an update does
 not reload a running instance; Activate explicitly switches it. Configuration
 changes use the module page's JSON control until a declarative form schema is added.
+
+## All operating modes are packages — LCData 0.2.0
+
+Every standard mode is now implemented in its package; the entry returns its
+scene instance rather than requesting a core renderer. HAL/Weather/Character
+use identical paths/API and are only marked non-removable. Existing controls
+use canonical IDs; old module_hourglass/module_fireplace aliases normalize.
+The initial build includes all ten packages; other packages remain discoverable
+through the same catalog. See [storage and lifecycle](content.md).
+
+Native mode actions retain their existing persistence rules: feeding/starting
+does not serialize commands. Generic future module settings remain bounded JSON.
+Character receives context.character_store and keeps artwork under a separate
+characters/catalog.json endpoint. Weather uses shared provider/cache state;
+its renderer code unloads normally. Running Timer continues across views.

@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "christmas_tree",
+  "name": "Christmas Tree",
+  "description": "Christmas Tree operating mode for LCData",
+  "author": "ccsimmons",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.2.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "module.py",
+      "bytes": 1821,
+      "sha256": "3dea3ea7207c41547282662a9cb1af5c4cee8db72945a4c5a9bbfd32ccddee82"
+    }
+  ]
+}

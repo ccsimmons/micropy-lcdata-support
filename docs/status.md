@@ -103,3 +103,141 @@ characters. This commit publishes the reviewed support structure, two API-1 modu
 adapters, Amber theme and validation workflow. Live endpoint verification follows
 push; core will activate the new URLs only after those checks succeed. No hardware
 verification is inferred. Prior pending-publication entries above are historical.
+
+## Completion clarification and selector loading — 2026-12-13
+
+Correction to earlier "all ten checkpoints complete" reporting: the original
+request contains ten sections but five implementation phases. Completing the
+agreed local foundation checkpoints did not complete conversion of every mode
+or device acceptance. Current phase status:
+
+| Original implementation phase | Actual status |
+| --- | --- |
+| 1 Repository consolidation | Published support rename, category endpoints, character preservation and core cutover complete; live HTTPS files verified |
+| 2 Unified content management | Implemented and host-tested; full device/browser acceptance pending |
+| 3 Downloadable modules | API/lifecycle/install/rollback/recovery implemented and host-tested; Hourglass and Fireplace are adapters requiring shared core renderers, not independently extracted implementations; device acceptance pending |
+| 4 Themes | Declarative schema/install/selection and Amber implemented and host-tested; broader module styling and device visual validation pending |
+| 5 Expansion | Started, not complete: remaining modes are not installable packages and full independent extraction has not been done |
+
+All ten current modes remain available in core source: Character, Christmas Tree,
+Fireplace, Fishbowl, HAL, Hourglass, Moon Phase, Seasons, Timer and Weather. Only
+Hourglass/Fireplace have support-repo module manifests/adapters. Seven characters
+and Amber are support content. No claim that all modes have been converted.
+
+Main mode selector now starts with a blank disabled selection and hides the
+current-mode/return labels until fetched state is applied. Cached page returns
+also reset/refetch, avoiding a guessed/stale mode flash. Rebuilt both targets;
+actual browser appearance awaits confirmation. No commit/push for this UI change.
+
+## All operating modes are packages — LCData 0.2.0
+
+Each of the ten mode implementations now lives in a downloadable support package:
+Character, Christmas Tree, Fireplace, Fishbowl, HAL, Hourglass, Moon Phase, Seasons,
+Timer and Weather. Hourglass/Fireplace version 2 replace the version-1 adapters
+with their actual implementation; other mode packages start at 1. All require
+LCData 0.2.0. Existing version-1 adapters remain immutable for older clients but
+are not the latest packages and their renderer capabilities are no longer exposed
+by the new core. No character artwork or theme versions changed.
+
+**Only HAL, Weather and Character are built in**, meaning the shared module
+policy marks their IDs non-removable. They have ordinary manifests, versions,
+registry entries and paths, exactly like removable modules:
+`data/content/modules/<id>/<version>/`. There is no builtin-module directory,
+separate protected registry, embedded renderer or duplicate protected copy.
+Protection is enforced in the web API and ContentStore.uninstall, not trusted
+remote metadata. They can still update, roll back or be disabled for recovery.
+
+The first complete build includes all ten initial packages in those standard
+paths. Bootstrap registers valid manually uploaded packages; installed registry
+and settings are not shipped/overwritten. The selector lists installed compatible
+enabled modules only, with canonical mode IDs preserving existing controls.
+Earlier module_hourglass/module_fireplace route/default aliases normalize to the
+canonical ID. Optional custom packages retain module_<id> names.
+
+Content → Modules shows **Uninstall**, disabled for the three built-ins and
+labelled Built in. Uninstalling an active removable module exits it and selects
+an available protected mode; uninstalling the default resets its selection through
+the API. The module's package directories and installed entry are removed. A
+shared hidden removal staging directory makes interrupted deletion undiscoverable
+at next boot; failed registry writes restore the package. Reboot does not reinstall
+removed modules. Reinstall uses the ordinary catalog/install action and can reuse
+preserved settings. A later full initial-build upload intentionally restores any
+packages it includes; ordinary core-only updates should omit package folders the
+user intentionally uninstalled.
+
+Existing per-mode saved captions/preferences remain in data/. Native controls
+perform their existing validated persistence; transient Feed/Start actions are
+not serialized as configuration. In-session paused scene state is retained as
+bounded data while code unloads; Character retains selection/caption and reloads
+only selected artwork. Timer remains loaded while running so it continues across
+views. Weather provider data lives in a shared core cache independently of its
+renderer, so Weather updates/reloads do not lose city selection or readings.
+Other inactive mode code/frames unload. Attribute state handling uses dir/getattr/setattr,
+not CPython-only instance dictionary assumptions.
+
+Fault recovery first tries available HAL/Weather/Character packages. If none can
+run, core draws a small internal recovery screen and keeps content-management
+networking available. That error view is not an additional selectable built-in
+module. Quarantined modules require explicit Enable for retry; abrupt power loss
+still conservatively quarantines the prior active module, including a protected
+one. Storage protection does not prevent recovery disable/rollback.
+
+Character has its own operating-mode package at
+`modules/character/1/manifest.json`; artwork stays independent at
+`characters/catalog.json` and `characters/<id>.json`. Existing `/character` controls
+and `/api/characters` check/download/remove endpoints remain. Character module
+protection is independent from Santa/Rudolph/Snowman artwork protection.
+
+Initial package source is maintained in the support repository and mirrored into
+core's public data/content/modules/ via `python3 scripts/sync_modules.py`.
+Core modes/<name>.py files are host-test compatibility shims only; neither those
+shims nor the CPython-only loader are deployed. Builds include shared caption/
+lighting helpers and full validated package files, not core scene implementations.
+Run support validation, core tests, scripts/check_support.py and both builds after
+changes. No physical rendering, MicroPython heap, browser interaction or hardware
+reset success may be inferred from these host checks.
+
+This conversion is local and has not been committed/pushed. Publishing the updated
+support catalog/packages and core 0.2.0 requires explicit approval. Until then the
+new packages are usable from rebuilt initial deployment folders but not yet
+available from the live GitHub catalog. Keep secrets.py and existing data settings
+when deploying; no root-file migration was added.
+
+## All-mode conversion verification — 2026-12-13
+
+162 host tests pass, including all ten real packages, protected uninstall API/store
+rejection, removing every removable mode, active-mode fallback, durable reboot,
+interrupted removal cleanup, registry-write rollback, reinstall, running Timer,
+caption/Character selection continuity and shared Weather cache reload. The generated
+application boots/shuts down with mocked hardware/network, discovering ten package
+modes without importing obsolete core renderers. No real device test claimed.
+
+Syntax: 100 core/source Python files. Local fixture downloader installs, activates,
+renders, configures/unloads all ten packages and uninstalls/re-downloads all seven
+removable ones. Support validator passes with 12 immutable package versions and
+ten latest entries, preserving seven characters and Amber. Both builds succeed:
+Pico 68 files, XIAO 67. Verified exact support/package byte mirrors, common storage
+for all ten, no shipped registry/private settings/credentials or CPython host
+loader, no individual core scene files and no C5 RP2350 probe. JavaScript syntax,
+unique HTML IDs, uninstall UI and both git diff --check checks pass.
+
+Character is a non-removable ordinary module with separate characters/catalog.json
+artwork endpoint and existing /character plus /api/characters controls. No commit
+or push for this conversion: live catalog remains at the prior two adapters until
+explicit publication approval. Core 0.2.0 and support changes must be published
+and deployed together; initial build packages are available locally now.
+
+## All-mode publication authorized — 2026-12-13
+
+The user explicitly requested commit and push of the all-mode conversion,
+uninstall changes and UI refinements. This release contains ten complete module
+packages (Hourglass/Fireplace v2, eight others v1), three non-removable IDs sharing
+ordinary package storage, and corresponding core 0.2.0 changes. Character artwork
+retains its separate endpoint and unchanged bytes/versions.
+
+Publication is prepared in an isolated checkout. Unfinished games category and
+Video Game package work in the shared support checkout is excluded and preserved.
+Support validation uses this release's two-category package schema and ten-entry
+module catalog. Current core host suite passes 162 tests; package integration
+respects compatibility and skips unrelated future-core packages. No device test
+is claimed. Live endpoint and GitHub workflow verification follow the push.

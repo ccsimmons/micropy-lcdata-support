@@ -142,3 +142,76 @@ HTTP routes. Local support integration installs real packages through the client
 with a fixture transport and mocked display. This does not verify live GitHub
 publication, MicroPython execution/heap, TLS on either device, reset behavior,
 browser interaction, SPI output or physical graphics.
+
+## All operating modes are packages — LCData 0.2.0
+
+Each of the ten mode implementations now lives in a downloadable support package:
+Character, Christmas Tree, Fireplace, Fishbowl, HAL, Hourglass, Moon Phase, Seasons,
+Timer and Weather. Hourglass/Fireplace version 2 replace the version-1 adapters
+with their actual implementation; other mode packages start at 1. All require
+LCData 0.2.0. Existing version-1 adapters remain immutable for older clients but
+are not the latest packages and their renderer capabilities are no longer exposed
+by the new core. No character artwork or theme versions changed.
+
+**Only HAL, Weather and Character are built in**, meaning the shared module
+policy marks their IDs non-removable. They have ordinary manifests, versions,
+registry entries and paths, exactly like removable modules:
+`data/content/modules/<id>/<version>/`. There is no builtin-module directory,
+separate protected registry, embedded renderer or duplicate protected copy.
+Protection is enforced in the web API and ContentStore.uninstall, not trusted
+remote metadata. They can still update, roll back or be disabled for recovery.
+
+The first complete build includes all ten initial packages in those standard
+paths. Bootstrap registers valid manually uploaded packages; installed registry
+and settings are not shipped/overwritten. The selector lists installed compatible
+enabled modules only, with canonical mode IDs preserving existing controls.
+Earlier module_hourglass/module_fireplace route/default aliases normalize to the
+canonical ID. Optional custom packages retain module_<id> names.
+
+Content → Modules shows **Uninstall**, disabled for the three built-ins and
+labelled Built in. Uninstalling an active removable module exits it and selects
+an available protected mode; uninstalling the default resets its selection through
+the API. The module's package directories and installed entry are removed. A
+shared hidden removal staging directory makes interrupted deletion undiscoverable
+at next boot; failed registry writes restore the package. Reboot does not reinstall
+removed modules. Reinstall uses the ordinary catalog/install action and can reuse
+preserved settings. A later full initial-build upload intentionally restores any
+packages it includes; ordinary core-only updates should omit package folders the
+user intentionally uninstalled.
+
+Existing per-mode saved captions/preferences remain in data/. Native controls
+perform their existing validated persistence; transient Feed/Start actions are
+not serialized as configuration. In-session paused scene state is retained as
+bounded data while code unloads; Character retains selection/caption and reloads
+only selected artwork. Timer remains loaded while running so it continues across
+views. Weather provider data lives in a shared core cache independently of its
+renderer, so Weather updates/reloads do not lose city selection or readings.
+Other inactive mode code/frames unload. Attribute state handling uses dir/getattr/setattr,
+not CPython-only instance dictionary assumptions.
+
+Fault recovery first tries available HAL/Weather/Character packages. If none can
+run, core draws a small internal recovery screen and keeps content-management
+networking available. That error view is not an additional selectable built-in
+module. Quarantined modules require explicit Enable for retry; abrupt power loss
+still conservatively quarantines the prior active module, including a protected
+one. Storage protection does not prevent recovery disable/rollback.
+
+Character has its own operating-mode package at
+`modules/character/1/manifest.json`; artwork stays independent at
+`characters/catalog.json` and `characters/<id>.json`. Existing `/character` controls
+and `/api/characters` check/download/remove endpoints remain. Character module
+protection is independent from Santa/Rudolph/Snowman artwork protection.
+
+Initial package source is maintained in the support repository and mirrored into
+core's public data/content/modules/ via `python3 scripts/sync_modules.py`.
+Core modes/<name>.py files are host-test compatibility shims only; neither those
+shims nor the CPython-only loader are deployed. Builds include shared caption/
+lighting helpers and full validated package files, not core scene implementations.
+Run support validation, core tests, scripts/check_support.py and both builds after
+changes. No physical rendering, MicroPython heap, browser interaction or hardware
+reset success may be inferred from these host checks.
+
+The user approved committing/pushing the updated support catalog/packages and
+core 0.2.0 on 2026-12-13. Deploy the updated initial build before installing these
+new package versions from the live catalog. Keep secrets.py and existing data settings
+when deploying; no root-file migration was added.

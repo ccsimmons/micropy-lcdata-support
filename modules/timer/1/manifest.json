@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "timer",
+  "name": "Timer",
+  "description": "Timer operating mode for LCData",
+  "author": "ccsimmons",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.2.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "module.py",
+      "bytes": 3518,
+      "sha256": "c5211f512f475d0464ec0dcaa48d8c97e1a507abb4d89805c29c5160027e327e"
+    }
+  ]
+}

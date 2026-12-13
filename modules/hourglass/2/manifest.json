@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "hourglass",
+  "name": "Hourglass",
+  "description": "Hourglass operating mode for LCData",
+  "author": "ccsimmons",
+  "version": 2,
+  "api": 1,
+  "min_lcdata": "0.2.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "module.py",
+      "bytes": 5082,
+      "sha256": "2a26907784aeb0df13218742e50170a45dd36c1d980f3554d2b4f4fbe347cabe"
+    }
+  ]
+}

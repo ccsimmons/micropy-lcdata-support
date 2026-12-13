@@ -30,3 +30,27 @@ Hourglass/Fireplace adapters intentionally reuse shared rendering services; Ambe
 is declarative. Host integration runs in the core via scripts/check_support.py.
 No raw endpoint publication, MicroPython execution or hardware test may be inferred
 from local fixtures.
+
+## All operating modes are packages — LCData 0.2.0
+
+The user explicitly requested extraction of all ten modes and Uninstall. This
+supersedes earlier adapter-only/built-in-renderer instructions. Full implementations
+live in support modules/<id>/<version>/; app data/content/modules/ is a verified
+initial-deployment mirror, synced with scripts/sync_modules.py. Host modes/*.py
+imports are compatibility shims and are excluded from deployment. Core retains
+only shared caption/lighting helpers and provider/network services.
+
+Only HAL, Weather and Character are non-removable by fixed ID policy. Do not add
+a builtin-module directory, second registry, embedded copy or special protected
+storage. Protection must be enforced in ContentStore and web actions. Preserve
+Character's separate artwork catalog/HTTP APIs and three protected artwork IDs.
+
+Preserve specialized controls, saved captions/preferences, running Timer behavior
+and shared Weather cache across renderer reloads. Recovery uses available
+protected packages, then an internal error screen (not a selectable fourth mode).
+Uninstall must remain durable across reset; do not auto-download/reseed removed
+modules. Full build uploads intentionally restore included initial packages.
+
+Run packaged-mode tests, scripts/check_support.py, support validation and both
+builds. Keep prior v1 packages immutable; new packages require core 0.2.0. The user approved committing/pushing this conversion on 2026-12-13. Do not
+claim device validation; future unrelated publication requires approval.

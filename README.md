@@ -37,15 +37,22 @@ Device paths stay `data/characters/builtin/` and `data/characters/downloaded/`.
 | Character | snoopy | 2 | Seated floppy-ear dog, wave and blink |
 | Character | wall_e | 1 | Binocular eyes and gripper wave |
 | Character | pacman | 1 | Chomping mouth and blue ghost |
-| Module | hourglass | 1 | Proof of concept using LCData's shared Hourglass renderer |
-| Module | fireplace | 1 | Second adapter using the shared Fireplace renderer |
+| Module | hourglass | 2 | Full one-minute sand animation |
+| Module | fireplace | 2 | Full procedural fireplace animation |
+| Module | character | 1 | Character mode |
+| Module | christmas_tree | 1 | Christmas Tree mode |
+| Module | fishbowl | 1 | Fishbowl mode |
+| Module | hal | 1 | HAL mode |
+| Module | moon_phase | 1 | Moon Phase mode |
+| Module | seasons | 1 | Seasons mode |
+| Module | timer | 1 | Timer mode |
+| Module | weather | 1 | Weather mode |
 | Theme | amber | 1 | Amber text/dark background for Hourglass and Timer |
 
 All character defaults remain scrolling HELLO WORLD!. Artwork is data only;
-module packages contain trusted executable Python. Existing built-in modes remain
-in the core. The two initial packages deliberately reuse shared rendering services
-rather than duplicate them; they demonstrate packaging/lifecycle, not removal of
-the built-in renderers. Future independent modes can render through the same API.
+module packages contain trusted executable Python. All ten mode implementations now live in packages. HAL, Weather and Character
+are non-removable by policy but use the same package storage. Legacy Hourglass/
+Fireplace v1 adapters remain only for older clients; v2 contains the full scenes.
 
 ## Layout and development
 
@@ -72,3 +79,19 @@ CI performs read-only validation. Publishing requires separate approval.
 No credentials belong here. Character likenesses may involve third-party rights;
 this repository does not assert ownership of them. Host validation does not prove
 physical display/network behavior.
+
+## All operating modes are packages — LCData 0.2.0
+
+All ten modes now have complete packages in LCData Support; Hourglass/Fireplace v2
+replace the old core-renderer adapters. HAL, Weather and Character are the only
+non-removable built-ins, enforced by ID policy. They use the same
+`data/content/modules/<id>/<version>/` storage/registry as every other module.
+
+Content → Modules supports Uninstall for the other seven. Uninstalled modules
+leave the selector and stay removed after reboot; reinstall uses the catalog.
+Initial builds include all ten to preserve the existing setup. Character artwork
+keeps its independent `characters/catalog.json` endpoint. See
+[package storage, lifecycle and deployment](docs/content.md).
+
+The user approved publication of core 0.2.0 and all ten module packages on
+2026-12-13. Deploy the corresponding core build to use these package versions.

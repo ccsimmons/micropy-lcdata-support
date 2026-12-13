@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "seasons",
+  "name": "Seasons",
+  "description": "Seasons operating mode for LCData",
+  "author": "ccsimmons",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.2.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "module.py",
+      "bytes": 10014,
+      "sha256": "524cdb4e692493f25f58d16c0ab52fdc8ad6adac1e3d6f7611776ab33a8871fe"
+    }
+  ]
+}
