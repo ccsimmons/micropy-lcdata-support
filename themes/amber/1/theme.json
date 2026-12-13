@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "palette": {
+    "background": "#100C06",
+    "foreground": "#FFD799"
+  },
+  "text": {
+    "scale": 1
+  },
+  "display": {
+    "border": false
+  },
+  "modules": [
+    "hourglass",
+    "module_hourglass",
+    "timer"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "category": "themes",
+  "items": [
+    {
+      "id": "amber",
+      "name": "Amber",
+      "version": 1,
+      "manifest": "themes/amber/1/manifest.json",
+      "sha256": "9a870d460a92177dbfa9a1d8c04f33b5e18c95623d7275b5c9741b568f21eb7a"
+    }
+  ]
+}

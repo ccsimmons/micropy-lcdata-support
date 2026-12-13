@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "hourglass",
+  "name": "Hourglass",
+  "description": "Hourglass content package for LCData",
+  "author": "ccsimmons",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.1.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240",
+    "hourglass_renderer"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "module.py",
+      "bytes": 447,
+      "sha256": "4852c564a3c9c39af99e41f143b9719c2e7ce57f86c70120e8ecf5eb102431a8"
+    }
+  ]
+}

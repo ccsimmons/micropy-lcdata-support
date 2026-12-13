@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "category": "modules",
+  "items": [
+    {
+      "id": "fireplace",
+      "name": "Fireplace",
+      "version": 1,
+      "manifest": "modules/fireplace/1/manifest.json",
+      "sha256": "b0db9cdaf0aa7cbeb137b9634d855a6b7721b95fd591fde52181eb5a8a0658ee"
+    },
+    {
+      "id": "hourglass",
+      "name": "Hourglass",
+      "version": 1,
+      "manifest": "modules/hourglass/1/manifest.json",
+      "sha256": "6180cb635800b60244b22b05444405e3a04fe9cb37cdff9cfc0de341ec4c834f"
+    }
+  ]
+}

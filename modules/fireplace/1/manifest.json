@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "fireplace",
+  "name": "Fireplace",
+  "description": "Fireplace content package for LCData",
+  "author": "ccsimmons",
+  "version": 1,
+  "api": 1,
+  "min_lcdata": "0.1.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240",
+    "fireplace_renderer"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "module.py",
+      "bytes": 511,
+      "sha256": "244d06362c734c4f0ff66d39c77278ad67a2694bed62db3c488805c6f7d00b20"
+    }
+  ]
+}

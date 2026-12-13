@@ -51,3 +51,55 @@ User requested a clearer Snoopy. Replaced separate head ellipses with one contin
 ## Snoopy v2 and README commit — 2026-12-13
 
 User authorized committing the character repository updates. Includes Snoopy v2 redraw and matching catalog checksum, README version/animation description and removal of the requested Felix detail paragraph. Catalog validation passes for seven characters; other character data unchanged. This action commits locally only; no push requested for this commit.
+
+## Checkpoint 1 — local consolidation (2026-12-13)
+
+Renamed local checkout to micropy-lcdata-support without reinitializing Git.
+Moved the character catalog to characters/catalog.json, kept all seven artwork
+files byte-for-byte, added root discovery and empty module/theme catalogs.
+Updated character generator and repository instructions. Remote identity remains
+unchanged pending explicit approval; no commit/push.
+
+## Approved content rollout — checkpoints 2–10 (2026-12-13)
+
+Core endpoints use the intended centralized support base; legacy character
+production remains active until separate remote rename/publication approval.
+New character category path resolution preserves schema 1 and existing device
+installations. Seven artwork files and catalog metadata match HEAD 3f5c8c6 exactly.
+
+Hourglass v1 and Fireplace v1 are API-1 packages using shared LCData renderers;
+all built-in modes remain. Amber v1 is a declarative theme for Hourglass/Timer.
+Manifest/catalog contracts include versions, targets, capabilities, file sizes
+and checksums. Package dependencies are explicitly unsupported in API 1.
+
+Core now provides staged verified downloads, persistent registry, unified web
+management, lazy lifecycle, configuration, rollback/removal, crash-session
+quarantine and built-in fallback, plus persistent compatible theme selection.
+No character schema changes, credentials, wiring changes or root migration.
+
+Publishing tools/CI validate immutable version paths, schemas, checksums and
+catalogs. See docs/content.md, module-api.md and publishing.md for API/security,
+old-client endpoint incompatibility and coordinated cutover. Shared validators
+match core (with only the standalone import adjusted).
+
+Verification: 148 core tests; 86 core Python syntax checks; support validator;
+actual local packages install/activate/render/configure/unload/offline restore via
+fixture transport; both builds (Pico 57 files, XIAO 56); JS syntax, unique HTML IDs,
+private-file exclusion and C5 isolation. History/artwork preserved. No actual
+browser/device execution or live support endpoint verification claimed.
+
+Ten checkpoints are implemented and host-verified; production cutover is pending.
+Origin still names micropy-lcdata-characters; no remote rename/change, commit or
+push. SUPPORT_PUBLISHED remains false until separately approved publication.
+
+## Approved GitHub publication — 2026-12-13
+
+User explicitly approved step 1: GitHub repository rename and commit/push of both
+repositories. Renamed the existing GitHub micropy-lcdata-characters repository to
+micropy-lcdata-support through the authenticated API; verified its returned identity
+and updated origin to the new HTTPS URL. Local checkout/history remain intact.
+Validated root/category/package schemas, sizes/checksums and seven unchanged
+characters. This commit publishes the reviewed support structure, two API-1 module
+adapters, Amber theme and validation workflow. Live endpoint verification follows
+push; core will activate the new URLs only after those checks succeed. No hardware
+verification is inferred. Prior pending-publication entries above are historical.
