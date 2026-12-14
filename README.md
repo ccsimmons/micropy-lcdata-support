@@ -111,7 +111,12 @@ assert ownership of them. Bird photo licenses and attribution accompany each car
 
 ### Fire
 
-Download or update Fire (package ID `fireplace`, v3), then choose Fire, Fireplace
+Download or update Fire (package ID `fireplace`, v4), then choose Fire, Fireplace
 or Match on its controls page. Match burns for 15 seconds of active animation
-and stays spent until Strike match is pressed or the scene is selected again.
+with a rising smoke plume that thickens as it burns out. Smoke fades over the
+next six seconds; the match stays spent until Strike match is pressed or the
+scene is selected again.
 The selected scene and existing COZY caption are preserved across restarts.
+
+Module authors: see [device memory qualification](docs/memory-testing.md) before
+changing a package's supported devices.

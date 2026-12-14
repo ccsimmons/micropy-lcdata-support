@@ -51,6 +51,23 @@ def validate_catalog(data, category):
     return data
 
 
+def validate_compatibility(data,catalog):
+    """Optional discovery metadata bound to every exact catalog manifest hash."""
+    require(isinstance(data,dict) and set(data)=={'schema','revision','category','items'}, 'Invalid compatibility metadata')
+    require(type(data['schema']) is int and data['schema']==1 and data['category']==catalog['category'] and data['revision']==catalog['revision'], 'Stale compatibility metadata')
+    require(isinstance(data['items'],list) and len(data['items'])==len(catalog['items']), 'Incomplete compatibility metadata')
+    expected={item['id']:item for item in catalog['items']};seen=set()
+    for item in data['items']:
+        require(isinstance(item,dict) and set(item)=={'id','version','sha256','targets','min_lcdata','capabilities'}, 'Invalid compatibility item')
+        prior=expected.get(item['id'])
+        require(prior is not None and item['id'] not in seen and item['version']==prior['version'] and item['sha256']==prior['sha256'], 'Compatibility manifest mismatch')
+        require(isinstance(item['targets'],list) and 1<=len(item['targets'])<=2 and len(set(item['targets']))==len(item['targets']) and all(t in ('pico2w','xiao_esp32c5') for t in item['targets']), 'Invalid compatibility targets')
+        semver(item['min_lcdata'])
+        require(isinstance(item['capabilities'],list) and len(item['capabilities'])<=16 and all(valid_id(c) for c in item['capabilities']), 'Invalid compatibility capabilities')
+        seen.add(item['id'])
+    return data
+
+
 def validate_manifest(data, category, expected=None):
     fields={'schema','category','id','name','description','author','version','api','min_lcdata','targets','capabilities','dependencies','entry','files'}
     require(isinstance(data,dict) and set(data) in (fields,fields|{'library'}), 'Invalid package manifest')

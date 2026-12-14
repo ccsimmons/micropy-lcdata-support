@@ -53,6 +53,9 @@ for name in result.stdout.splitlines():
     original=subprocess.run(['git','show','HEAD:'+name],cwd=ROOT,capture_output=True,check=True).stdout
     if not file.is_file() or file.read_bytes()!=original:
         raise ValueError('Committed package versions are immutable: '+name)
+from qualify_module import validate_evidence
+validate_evidence(ROOT)
+subprocess.run([sys.executable,str(ROOT/'tools/test_memory_qualification.py')],check=True)
 subprocess.run([sys.executable,str(ROOT/'tools/test_games.py')],check=True)
 subprocess.run([sys.executable,str(ROOT/'tools/test_birds.py')],check=True)
 subprocess.run([sys.executable,str(ROOT/'tools/test_skylines.py')],check=True)

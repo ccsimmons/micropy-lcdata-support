@@ -127,3 +127,12 @@ LCData 0.5.1 extends `context.library.resource(id, path)` to bundled items.
 Resources must be declared in the owning module manifest and match its size/hash,
 allowing bundled JSON cards with binary photos. Random downloads exclude bundled
 IDs. Birds v3 uses this generic API for three protected offline photo cards.
+
+## Device and memory qualification
+
+The manifest's existing `targets` list is the device compatibility flag. Use
+`["xiao_esp32c5"]` only after matching on-device reports show insufficient Pico
+heap and successful XIAO operation. See [memory testing](memory-testing.md) for
+the real-app observer, sampled-heap limits, web-admin stress requirements and
+new-version qualification tool. Do not infer heap from host fixtures or rewrite
+an existing release to change targets.

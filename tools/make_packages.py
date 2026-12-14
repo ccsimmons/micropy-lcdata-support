@@ -3,7 +3,7 @@ from pathlib import Path
 import hashlib
 import json
 import sys
-from content_data import validate_manifest, validate_catalog, validate_theme, validate_library_package
+from content_data import validate_manifest, validate_catalog, validate_theme, validate_library_package, validate_compatibility
 
 ROOT=Path(__file__).resolve().parents[1]
 check='--check' in sys.argv
@@ -49,4 +49,15 @@ for category,folder in [('modules',ROOT/'modules'),('themes',ROOT/'themes')]+[(i
         if changed: raise ValueError('Catalog out of date: '+category)
     else:
         path.write_text(json.dumps(data,indent=2)+'\n')
+    if category=='modules':
+        details=[]
+        for item in items:
+            manifest=json.loads((ROOT/item['manifest']).read_text())
+            details.append(dict(id=item['id'],version=item['version'],sha256=item['sha256'],targets=manifest['targets'],min_lcdata=manifest['min_lcdata'],capabilities=manifest['capabilities']))
+        metadata=dict(schema=1,revision=data['revision'],category=category,items=details)
+        validate_compatibility(metadata,data)
+        compatibility_path=folder/'compatibility.json'
+        if check:
+            if not compatibility_path.exists() or json.loads(compatibility_path.read_text())!=metadata:raise ValueError('Compatibility metadata out of date')
+        else:compatibility_path.write_text(json.dumps(metadata,indent=2)+'\n')
     print('Validated',category,len(entries),'versions;',len(items),'catalog entries')

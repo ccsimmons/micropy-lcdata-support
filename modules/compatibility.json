@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "revision": 12,
+  "category": "modules",
+  "items": [
+    {
+      "id": "birds",
+      "version": 4,
+      "sha256": "085fc40a0d5ac643fe948536a67ed029ca1b81c98d7d08334126ff9cdafe37d9",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.6.1",
+      "capabilities": [
+        "display_135x240"
+      ]
+    },
+    {
+      "id": "character",
+      "version": 2,
+      "sha256": "775bc79323e2ed29103bf9506badad7ba77fae7f6a90333db42b36344e1b64fc",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.3.0",
+      "capabilities": [
+        "display_135x240"
+      ]
+    },
+    {
+      "id": "christmas_tree",
+      "version": 1,
+      "sha256": "b2d029a51c76b6ba58ff90be2313aa3636246ad31716c33fc3ae15894b6e3d48",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.2.0",
+      "capabilities": [
+        "display_135x240"
+      ]
+    },
+    {
+      "id": "city_skylines",
+      "version": 1,
+      "sha256": "38b15ff0ee84ddaf62e1c3974ce9f6bc0c178b3cd9dd4fc43a7e7ca7023985d1",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.5.0",
+      "capabilities": [
+        "display_135x240"
+      ]
+    },
+    {
+      "id": "fireplace",
+      "version": 4,
+      "sha256": "04a0731d31865a2c623f083d94bdf6164d6264abcef272d490b110ac7eb9e7c5",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.2.0",
+      "capabilities": [
+        "display_135x240"
+      ]
+    },
+    {
+      "id": "fishbowl",
+      "version": 2,
+      "sha256": "d2686756e3d46ec2a52322d6a07715165efb60a325717952369d045ce4fbe2e8",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.6.1",
+      "capabilities": [
+        "display_135x240"
+      ]
+    },
+    {
+      "id": "hal",
+      "version": 1,
+      "sha256": "a716d72650d91c929a743faa6864c0eb7b659e0c6a89abbfc1838be8263051fb",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.2.0",
+      "capabilities": [
+        "display_135x240"
+      ]
+    },
+    {
+      "id": "hourglass",
+      "version": 2,
+      "sha256": "d916383a777c36dd5b6318c20be7a45d96a1558b403759e5c5172e5c5ae68fe5",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.2.0",
+      "capabilities": [
+        "display_135x240"
+      ]
+    },
+    {
+      "id": "moon_phase",
+      "version": 1,
+      "sha256": "b44c4710db1a91c36c4158d32f32adcab34406d9cec513b5431a9733693fe79c",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.2.0",
+      "capabilities": [
+        "display_135x240"
+      ]
+    },
+    {
+      "id": "seasons",
+      "version": 2,
+      "sha256": "95c00a2c609d80149a56eca8c71e7f70c4639c19d0be0f32d505e4511a8fb303",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.2.0",
+      "capabilities": [
+        "display_135x240"
+      ]
+    },
+    {
+      "id": "timer",
+      "version": 1,
+      "sha256": "6d53ddc15c93adbaa9b3d4b865c39ef58d056dd2161ba5e7eacd4e8d75e3289f",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.2.0",
+      "capabilities": [
+        "display_135x240"
+      ]
+    },
+    {
+      "id": "video_game",
+      "version": 1,
+      "sha256": "fc7a64786213e2756f337111c96de10baf305168f0ef7dbed8810c8eec2eb381",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.3.0",
+      "capabilities": [
+        "display_135x240"
+      ]
+    },
+    {
+      "id": "weather",
+      "version": 1,
+      "sha256": "186ac62384576485d639daad2c695218462569d8797ce66f00d1d86e9663ef8a",
+      "targets": [
+        "pico2w",
+        "xiao_esp32c5"
+      ],
+      "min_lcdata": "0.2.0",
+      "capabilities": [
+        "display_135x240"
+      ]
+    }
+  ]
+}

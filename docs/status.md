@@ -403,4 +403,29 @@ local support install/render/uninstall integration, support schema/checksum
 validation and both target builds passed. Normal builds exclude optional Fire.
 On-device appearance and burn pacing remain unverified. Not committed/pushed.
 
+Fire v4 adds increasing smoke to Match: a bounded rising gray plume builds
+during its 15-second burn, peaks at burnout and clears over six seconds.
+Strike resets the smoke and flame; the spent match does not restart itself.
+No particle list, additional framebuffer or frame-time storage writes. Prior
+versions are unchanged. App mirror and catalog updated; 27 focused Fire/package
+tests, syntax, support validation/integration and both builds pass. Physical
+appearance remains unverified. No commit or push requested for this change.
+
+Module memory qualification: existing manifest targets already gate devices,
+so no parallel compatibility flag was introduced. Added support release tooling
+that derives target lists from matching real-device sampled heap reports, binds
+evidence to source manifest hashes, creates a new immutable package version,
+and validates evidence in CI. Core host tests cover XIAO-only install gating;
+a host-run hardware observer instruments real module load/render/configure/HTTP
+phases while keeping normal app networking. Qualification requires 180 active
+seconds, admin requests and at least 49,152 bytes sampled free-heap reserve.
+Host tests exercise synthetic metrics/policy only. No device measurements or
+compatibility restrictions were fabricated; no module targets changed yet.
+
+Discovery metadata is published separately as modules/compatibility.json to
+preserve existing catalog schemas. Modules checking uses at most one additional
+bounded metadata request; downloadable libraries keep catalog-only checks.
+The UI uses the existing incompatible marker to prevent unsupported installs;
+installation still verifies actual manifest compatibility independently.
+
 Pac-Man v2 and Tetris v2 replace CPython-only str.zfill with integer formatting. Regression exercises rendering with a string type that rejects zfill. Existing v1 paths unchanged; no hardware validation or publication performed.
