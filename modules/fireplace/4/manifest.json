@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "category": "modules",
+  "id": "fireplace",
+  "name": "Fire",
+  "description": "Fire, a brick hearth, or a timed match with increasing smoke as it burns out",
+  "author": "ccsimmons",
+  "version": 4,
+  "api": 1,
+  "min_lcdata": "0.2.0",
+  "targets": [
+    "pico2w",
+    "xiao_esp32c5"
+  ],
+  "capabilities": [
+    "display_135x240"
+  ],
+  "dependencies": [],
+  "entry": "module.py",
+  "files": [
+    {
+      "path": "module.py",
+      "bytes": 6765,
+      "sha256": "afb2f893e2e06397fb8d0c94c480e00d545dee297442fa885c7435f1391da3b7"
+    }
+  ]
+}

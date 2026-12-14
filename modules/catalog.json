@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 11,
+  "revision": 12,
   "category": "modules",
   "items": [
     {
@@ -34,9 +34,9 @@
     {
       "id": "fireplace",
       "name": "Fire",
-      "version": 3,
-      "manifest": "modules/fireplace/3/manifest.json",
-      "sha256": "42dd7df6e9d1202517244b0d58cf6a1c31c0442c51b4754d5972e51362a5de73"
+      "version": 4,
+      "manifest": "modules/fireplace/4/manifest.json",
+      "sha256": "04a0731d31865a2c623f083d94bdf6164d6264abcef272d490b110ac7eb9e7c5"
     },
     {
       "id": "fishbowl",
