@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "category": "games",
   "items": [
     {
       "id": "pacman",
       "name": "Pac-Man",
-      "version": 1,
-      "manifest": "downloadables/games/pacman/1/manifest.json",
-      "sha256": "18c02c860943dc7b9f25100258684855d7d4654408961c26fd8dffbcbf5df7d8"
+      "version": 2,
+      "manifest": "downloadables/games/pacman/2/manifest.json",
+      "sha256": "22e5cd0f9676150ac6145e0a5dfc0f852bfe53170a1838a972a889783a9f5d56"
     },
     {
       "id": "pitfall",
@@ -27,9 +27,9 @@
     {
       "id": "tetris",
       "name": "Tetris",
-      "version": 1,
-      "manifest": "downloadables/games/tetris/1/manifest.json",
-      "sha256": "fbdac8526cc394b2562cfb6ce9f9a945f4f8ca530f4869dcc9ae706026bc6afd"
+      "version": 2,
+      "manifest": "downloadables/games/tetris/2/manifest.json",
+      "sha256": "edb3a566be00593a250ca171a42cde500a74448302b304bcc1ad22260facc446"
     }
   ]
 }

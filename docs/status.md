@@ -402,3 +402,5 @@ Fire validation: 277 core host tests, Python and browser JavaScript syntax,
 local support install/render/uninstall integration, support schema/checksum
 validation and both target builds passed. Normal builds exclude optional Fire.
 On-device appearance and burn pacing remain unverified. Not committed/pushed.
+
+Pac-Man v2 and Tetris v2 replace CPython-only str.zfill with integer formatting. Regression exercises rendering with a string type that rejects zfill. Existing v1 paths unchanged; no hardware validation or publication performed.

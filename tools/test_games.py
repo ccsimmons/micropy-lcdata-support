@@ -24,7 +24,8 @@ class Library:
     def catalog(self):return [dict(id=g,name=g) for g in ('pacman','pitfall','tetris','pole_position')]
     def load(self,game):
         if game not in [g['id'] for g in self.catalog]:raise ValueError('Unknown game')
-        return load(ROOT/'downloadables/games'/game/'1/game.py')
+        version='2' if game in ('pacman','tetris') else '1'
+        return load(ROOT/'downloadables/games'/game/version/'game.py')
     def create(self,game,seed):return self.load(game)['create'](seed)
 
 class GamesTest(unittest.TestCase):
@@ -56,6 +57,18 @@ class GamesTest(unittest.TestCase):
         for t in range(0,120001,100):game.update(t,canvas)
         self.assertTrue(any(game.grid[0]))
         self.assertGreater(game.lines,0)
+    def test_score_rendering_without_cpython_only_string_methods(self):
+        class DeviceString(str):
+            def zfill(self, width):
+                raise AttributeError('MicroPython has no str.zfill')
+        for name, expected in [('pacman','000010'),('tetris','LINES 000')]:
+            namespace=Library().load(name)
+            namespace['str']=DeviceString
+            game=namespace['create'](123)
+            display=Display()
+            game.update(0,load(ROOT/'modules/video_game/1/module.py')['Canvas'](display))
+            self.assertIn(expected,display.messages)
+
     def test_selection_validation_and_restart(self):
         player=self.player('pacman');player.update(2000,Display())
         with self.assertRaises(ValueError):player.configure({'game':'unknown'})
